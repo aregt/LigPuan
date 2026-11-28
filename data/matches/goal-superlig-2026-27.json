@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 108,
+  "match_count": 111,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -3853,6 +3853,114 @@
         }
       },
       "half_time_home_goals": 0,
+      "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74iz3nowh6qu07wq67grbl",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-28",
+      "home_team_id": "samsun",
+      "away_team_id": "gencler",
+      "home_goals": 3,
+      "away_goals": 1,
+      "stats": {
+        "samsun": {
+          "corners": 5,
+          "shots": 14,
+          "shots_on_target": 5,
+          "fouls": 15,
+          "offsides": 1,
+          "yellow_cards": 3,
+          "saves": 1,
+          "passes": 424,
+          "accurate_passes": 353
+        },
+        "gencler": {
+          "corners": 1,
+          "shots": 14,
+          "shots_on_target": 2,
+          "fouls": 18,
+          "offsides": 3,
+          "yellow_cards": 4,
+          "saves": 2,
+          "passes": 377,
+          "accurate_passes": 291
+        }
+      },
+      "half_time_home_goals": 3,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74ivlzoviqqu07cvj5qvcn",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-27",
+      "home_team_id": "alanya",
+      "away_team_id": "konya",
+      "home_goals": 1,
+      "away_goals": 2,
+      "stats": {
+        "alanya": {
+          "corners": 3,
+          "shots": 12,
+          "shots_on_target": 2,
+          "fouls": 18,
+          "offsides": 1,
+          "yellow_cards": 6,
+          "saves": 2,
+          "passes": 419,
+          "accurate_passes": 351
+        },
+        "konya": {
+          "corners": 3,
+          "shots": 12,
+          "shots_on_target": 4,
+          "fouls": 11,
+          "offsides": 2,
+          "yellow_cards": 2,
+          "saves": 1,
+          "passes": 419,
+          "accurate_passes": 349
+        }
+      },
+      "half_time_home_goals": 1,
+      "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74ivm1ovisqu073oeulk0w",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-27",
+      "home_team_id": "rize",
+      "away_team_id": "kasimpasa",
+      "home_goals": 3,
+      "away_goals": 2,
+      "stats": {
+        "rize": {
+          "corners": 5,
+          "shots": 17,
+          "shots_on_target": 7,
+          "fouls": 9,
+          "offsides": 2,
+          "yellow_cards": 1,
+          "saves": 4,
+          "passes": 498,
+          "accurate_passes": 413
+        },
+        "kasimpasa": {
+          "corners": 2,
+          "shots": 13,
+          "shots_on_target": 6,
+          "fouls": 15,
+          "offsides": 0,
+          "yellow_cards": 2,
+          "saves": 4,
+          "passes": 415,
+          "accurate_passes": 330
+        }
+      },
+      "half_time_home_goals": 1,
       "half_time_away_goals": 1
     }
   ]
