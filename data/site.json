@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "league": "Türkiye Süper Lig",
-  "generated_at": "2026-11-29T01:54:47+00:00",
-  "match_count": 112,
+  "generated_at": "2026-11-29T17:21:16+00:00",
+  "match_count": 114,
   "coverage_total": 13,
   "source_kind": "provider",
   "latest_round": 13,
-  "latest_round_match_count": 4,
+  "latest_round_match_count": 6,
   "teams": [
     {
       "id": "amed",
@@ -175,6 +175,20 @@
       "rank": 4
     },
     {
+      "team_id": "basaksehir",
+      "name": "İstanbul Başakşehir",
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "goals_for": 28,
+      "goals_against": 20,
+      "average": 8,
+      "points": 23,
+      "points_deduction": 0,
+      "rank": 5
+    },
+    {
       "team_id": "kasimpasa",
       "name": "Kasımpaşa",
       "played": 13,
@@ -186,7 +200,21 @@
       "average": 6,
       "points": 23,
       "points_deduction": 0,
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "team_id": "kocaeli",
+      "name": "Kocaelispor",
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "goals_for": 16,
+      "goals_against": 11,
+      "average": 5,
+      "points": 23,
+      "points_deduction": 0,
+      "rank": 7
     },
     {
       "team_id": "fenerbahce",
@@ -198,34 +226,6 @@
       "goals_for": 31,
       "goals_against": 12,
       "average": 19,
-      "points": 20,
-      "points_deduction": 0,
-      "rank": 6
-    },
-    {
-      "team_id": "kocaeli",
-      "name": "Kocaelispor",
-      "played": 12,
-      "won": 6,
-      "drawn": 2,
-      "lost": 4,
-      "goals_for": 15,
-      "goals_against": 11,
-      "average": 4,
-      "points": 20,
-      "points_deduction": 0,
-      "rank": 7
-    },
-    {
-      "team_id": "basaksehir",
-      "name": "İstanbul Başakşehir",
-      "played": 12,
-      "won": 6,
-      "drawn": 2,
-      "lost": 4,
-      "goals_for": 23,
-      "goals_against": 19,
-      "average": 4,
       "points": 20,
       "points_deduction": 0,
       "rank": 8
@@ -261,13 +261,13 @@
     {
       "team_id": "corum",
       "name": "Çorum",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "drawn": 1,
-      "lost": 6,
+      "lost": 7,
       "goals_for": 23,
-      "goals_against": 25,
-      "average": -2,
+      "goals_against": 26,
+      "average": -3,
       "points": 16,
       "points_deduction": 0,
       "rank": 11
@@ -359,13 +359,13 @@
     {
       "team_id": "eyup",
       "name": "Eyüpspor",
-      "played": 12,
+      "played": 13,
       "won": 1,
       "drawn": 0,
-      "lost": 11,
-      "goals_for": 3,
-      "goals_against": 31,
-      "average": -28,
+      "lost": 12,
+      "goals_for": 4,
+      "goals_against": 36,
+      "average": -32,
       "points": 3,
       "points_deduction": 0,
       "rank": 18
@@ -388,8 +388,8 @@
           "coverage": 11
         },
         "kocaeli": {
-          "sum": 155,
-          "coverage": 12
+          "sum": 167,
+          "coverage": 13
         },
         "alanya": {
           "sum": 135,
@@ -416,12 +416,12 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 154,
-          "coverage": 12
+          "sum": 165,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 170,
-          "coverage": 12
+          "sum": 181,
+          "coverage": 13
         },
         "gencler": {
           "sum": 145,
@@ -444,8 +444,8 @@
           "coverage": 11
         },
         "eyup": {
-          "sum": 124,
-          "coverage": 12
+          "sum": 134,
+          "coverage": 13
         }
       }
     },
@@ -465,8 +465,8 @@
           "coverage": 11
         },
         "kocaeli": {
-          "sum": 55,
-          "coverage": 12
+          "sum": 57,
+          "coverage": 13
         },
         "alanya": {
           "sum": 38,
@@ -493,12 +493,12 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 60,
-          "coverage": 12
+          "sum": 61,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 55,
-          "coverage": 12
+          "sum": 61,
+          "coverage": 13
         },
         "gencler": {
           "sum": 45,
@@ -521,8 +521,8 @@
           "coverage": 11
         },
         "eyup": {
-          "sum": 39,
-          "coverage": 12
+          "sum": 41,
+          "coverage": 13
         }
       }
     },
@@ -542,8 +542,8 @@
           "coverage": 12
         },
         "kocaeli": {
-          "sum": 48,
-          "coverage": 12
+          "sum": 50,
+          "coverage": 13
         },
         "alanya": {
           "sum": 57,
@@ -570,12 +570,12 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 45,
-          "coverage": 12
+          "sum": 52,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 52,
-          "coverage": 11
+          "sum": 59,
+          "coverage": 12
         },
         "gencler": {
           "sum": 46,
@@ -598,8 +598,8 @@
           "coverage": 10
         },
         "eyup": {
-          "sum": 41,
-          "coverage": 11
+          "sum": 46,
+          "coverage": 12
         }
       }
     },
@@ -619,8 +619,8 @@
           "coverage": 10
         },
         "kocaeli": {
-          "sum": 24,
-          "coverage": 11
+          "sum": 27,
+          "coverage": 12
         },
         "alanya": {
           "sum": 21,
@@ -648,11 +648,11 @@
         },
         "corum": {
           "sum": 20,
-          "coverage": 12
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 15,
-          "coverage": 12
+          "sum": 17,
+          "coverage": 13
         },
         "gencler": {
           "sum": 25,
@@ -675,8 +675,8 @@
           "coverage": 11
         },
         "eyup": {
-          "sum": 10,
-          "coverage": 12
+          "sum": 13,
+          "coverage": 13
         }
       }
     },
@@ -696,8 +696,8 @@
           "coverage": 11
         },
         "kocaeli": {
-          "sum": 4883,
-          "coverage": 12
+          "sum": 5192,
+          "coverage": 13
         },
         "alanya": {
           "sum": 4649,
@@ -724,12 +724,12 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 5491,
-          "coverage": 12
+          "sum": 6063,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 5353,
-          "coverage": 12
+          "sum": 5890,
+          "coverage": 13
         },
         "gencler": {
           "sum": 4275,
@@ -752,8 +752,8 @@
           "coverage": 11
         },
         "eyup": {
-          "sum": 4810,
-          "coverage": 12
+          "sum": 5254,
+          "coverage": 13
         }
       }
     },
@@ -773,8 +773,8 @@
           "coverage": 11
         },
         "kocaeli": {
-          "sum": 3897,
-          "coverage": 12
+          "sum": 4133,
+          "coverage": 13
         },
         "alanya": {
           "sum": 3806,
@@ -801,12 +801,12 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 4641,
-          "coverage": 12
+          "sum": 5131,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 4478,
-          "coverage": 12
+          "sum": 4955,
+          "coverage": 13
         },
         "gencler": {
           "sum": 3285,
@@ -829,8 +829,8 @@
           "coverage": 11
         },
         "eyup": {
-          "sum": 4073,
-          "coverage": 12
+          "sum": 4441,
+          "coverage": 13
         }
       }
     },
@@ -928,7 +928,7 @@
         },
         "kocaeli": {
           "sum": 39,
-          "coverage": 12
+          "coverage": 13
         },
         "alanya": {
           "sum": 38,
@@ -955,12 +955,12 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 37,
-          "coverage": 12
+          "sum": 38,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 33,
-          "coverage": 12
+          "sum": 34,
+          "coverage": 13
         },
         "gencler": {
           "sum": 59,
@@ -983,8 +983,8 @@
           "coverage": 11
         },
         "eyup": {
-          "sum": 41,
-          "coverage": 12
+          "sum": 42,
+          "coverage": 13
         }
       }
     },
@@ -1004,8 +1004,8 @@
           "coverage": 11
         },
         "kocaeli": {
-          "sum": 158,
-          "coverage": 12
+          "sum": 173,
+          "coverage": 13
         },
         "alanya": {
           "sum": 165,
@@ -1032,12 +1032,12 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 152,
-          "coverage": 12
+          "sum": 168,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 158,
-          "coverage": 12
+          "sum": 169,
+          "coverage": 13
         },
         "gencler": {
           "sum": 184,
@@ -1060,8 +1060,8 @@
           "coverage": 11
         },
         "eyup": {
-          "sum": 122,
-          "coverage": 12
+          "sum": 131,
+          "coverage": 13
         }
       }
     },
@@ -1081,8 +1081,8 @@
           "coverage": 10
         },
         "kocaeli": {
-          "sum": 27,
-          "coverage": 12
+          "sum": 30,
+          "coverage": 13
         },
         "alanya": {
           "sum": 25,
@@ -1109,12 +1109,12 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 24,
-          "coverage": 12
+          "sum": 26,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 22,
-          "coverage": 11
+          "sum": 23,
+          "coverage": 12
         },
         "gencler": {
           "sum": 26,
@@ -1138,7 +1138,7 @@
         },
         "eyup": {
           "sum": 16,
-          "coverage": 12
+          "coverage": 13
         }
       }
     },
@@ -1235,8 +1235,8 @@
           "coverage": 12
         },
         "kocaeli": {
-          "sum": 5,
-          "coverage": 12
+          "sum": 6,
+          "coverage": 13
         },
         "alanya": {
           "sum": 3,
@@ -1264,11 +1264,11 @@
         },
         "corum": {
           "sum": 2,
-          "coverage": 12
+          "coverage": 13
         },
         "basaksehir": {
           "sum": 3,
-          "coverage": 12
+          "coverage": 13
         },
         "gencler": {
           "sum": 3,
@@ -1292,7 +1292,7 @@
         },
         "eyup": {
           "sum": 0,
-          "coverage": 12
+          "coverage": 13
         }
       }
     },
@@ -1312,8 +1312,8 @@
           "coverage": 11
         },
         "kocaeli": {
-          "sum": 173,
-          "coverage": 12
+          "sum": 184,
+          "coverage": 13
         },
         "alanya": {
           "sum": 179,
@@ -1340,12 +1340,12 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 189,
-          "coverage": 12
+          "sum": 201,
+          "coverage": 13
         },
         "basaksehir": {
-          "sum": 152,
-          "coverage": 12
+          "sum": 162,
+          "coverage": 13
         },
         "gencler": {
           "sum": 220,
@@ -1368,8 +1368,8 @@
           "coverage": 11
         },
         "eyup": {
-          "sum": 179,
-          "coverage": 12
+          "sum": 190,
+          "coverage": 13
         }
       }
     }

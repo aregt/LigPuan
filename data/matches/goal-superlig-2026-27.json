@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 112,
+  "match_count": 114,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -3998,6 +3998,78 @@
       },
       "half_time_home_goals": 0,
       "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74j7d7oz2cqu07cxr9u4gh",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-29",
+      "home_team_id": "eyup",
+      "away_team_id": "basaksehir",
+      "home_goals": 1,
+      "away_goals": 5,
+      "stats": {
+        "eyup": {
+          "corners": 5,
+          "shots": 10,
+          "shots_on_target": 2,
+          "fouls": 9,
+          "offsides": 3,
+          "yellow_cards": 0,
+          "saves": 1,
+          "passes": 444,
+          "accurate_passes": 368
+        },
+        "basaksehir": {
+          "corners": 7,
+          "shots": 11,
+          "shots_on_target": 6,
+          "fouls": 11,
+          "offsides": 2,
+          "yellow_cards": 1,
+          "saves": 1,
+          "passes": 537,
+          "accurate_passes": 477
+        }
+      },
+      "half_time_home_goals": 1,
+      "half_time_away_goals": 3
+    },
+    {
+      "match_id": "goal-cmu74j6hroysgqu07el5bkcrd",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-29",
+      "home_team_id": "corum",
+      "away_team_id": "kocaeli",
+      "home_goals": 0,
+      "away_goals": 1,
+      "stats": {
+        "corum": {
+          "corners": 7,
+          "shots": 11,
+          "shots_on_target": 1,
+          "fouls": 16,
+          "offsides": 0,
+          "yellow_cards": 2,
+          "saves": 1,
+          "passes": 572,
+          "accurate_passes": 490
+        },
+        "kocaeli": {
+          "corners": 2,
+          "shots": 12,
+          "shots_on_target": 2,
+          "fouls": 15,
+          "offsides": 3,
+          "yellow_cards": 3,
+          "saves": 0,
+          "passes": 309,
+          "accurate_passes": 236
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 1
     }
   ]
 }
