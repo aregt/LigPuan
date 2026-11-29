@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 111,
+  "match_count": 112,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -3962,6 +3962,42 @@
       },
       "half_time_home_goals": 1,
       "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74j3gvoxy5qu076cm7uroa",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-28",
+      "home_team_id": "gaziantep",
+      "away_team_id": "amed",
+      "home_goals": 1,
+      "away_goals": 2,
+      "stats": {
+        "gaziantep": {
+          "corners": 4,
+          "shots": 23,
+          "shots_on_target": 5,
+          "fouls": 10,
+          "offsides": 4,
+          "yellow_cards": 1,
+          "saves": 4,
+          "passes": 453,
+          "accurate_passes": 380
+        },
+        "amed": {
+          "corners": 6,
+          "shots": 10,
+          "shots_on_target": 6,
+          "fouls": 14,
+          "offsides": 0,
+          "yellow_cards": 2,
+          "saves": 4,
+          "passes": 362,
+          "accurate_passes": 286
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 0
     }
   ]
 }

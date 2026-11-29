@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "league": "Türkiye Süper Lig",
-  "generated_at": "2026-11-28T17:16:32+00:00",
-  "match_count": 111,
+  "generated_at": "2026-11-29T01:54:47+00:00",
+  "match_count": 112,
   "coverage_total": 13,
   "source_kind": "provider",
   "latest_round": 13,
-  "latest_round_match_count": 3,
+  "latest_round_match_count": 4,
   "teams": [
     {
       "id": "amed",
@@ -147,6 +147,20 @@
       "rank": 2
     },
     {
+      "team_id": "amed",
+      "name": "Amed",
+      "played": 13,
+      "won": 8,
+      "drawn": 2,
+      "lost": 3,
+      "goals_for": 30,
+      "goals_against": 18,
+      "average": 12,
+      "points": 26,
+      "points_deduction": 0,
+      "rank": 3
+    },
+    {
       "team_id": "besiktas",
       "name": "Beşiktaş",
       "played": 12,
@@ -157,20 +171,6 @@
       "goals_against": 14,
       "average": 13,
       "points": 25,
-      "points_deduction": 0,
-      "rank": 3
-    },
-    {
-      "team_id": "amed",
-      "name": "Amed",
-      "played": 12,
-      "won": 7,
-      "drawn": 2,
-      "lost": 3,
-      "goals_for": 28,
-      "goals_against": 17,
-      "average": 11,
-      "points": 23,
       "points_deduction": 0,
       "rank": 4
     },
@@ -345,13 +345,13 @@
     {
       "team_id": "gaziantep",
       "name": "Gaziantep FK",
-      "played": 12,
+      "played": 13,
       "won": 2,
       "drawn": 2,
-      "lost": 8,
-      "goals_for": 9,
-      "goals_against": 20,
-      "average": -11,
+      "lost": 9,
+      "goals_for": 10,
+      "goals_against": 22,
+      "average": -12,
       "points": 8,
       "points_deduction": 0,
       "rank": 17
@@ -376,8 +376,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 188,
-          "coverage": 12
+          "sum": 198,
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 246,
@@ -412,8 +412,8 @@
           "coverage": 12
         },
         "gaziantep": {
-          "sum": 142,
-          "coverage": 10
+          "sum": 165,
+          "coverage": 11
         },
         "corum": {
           "sum": 154,
@@ -453,8 +453,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 63,
-          "coverage": 12
+          "sum": 69,
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 87,
@@ -489,8 +489,8 @@
           "coverage": 12
         },
         "gaziantep": {
-          "sum": 39,
-          "coverage": 10
+          "sum": 44,
+          "coverage": 11
         },
         "corum": {
           "sum": 60,
@@ -530,8 +530,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 61,
-          "coverage": 11
+          "sum": 67,
+          "coverage": 12
         },
         "galatasaray": {
           "sum": 87,
@@ -566,8 +566,8 @@
           "coverage": 13
         },
         "gaziantep": {
-          "sum": 50,
-          "coverage": 11
+          "sum": 54,
+          "coverage": 12
         },
         "corum": {
           "sum": 45,
@@ -608,7 +608,7 @@
       "values": {
         "amed": {
           "sum": 32,
-          "coverage": 12
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 29,
@@ -643,8 +643,8 @@
           "coverage": 12
         },
         "gaziantep": {
-          "sum": 24,
-          "coverage": 9
+          "sum": 28,
+          "coverage": 10
         },
         "corum": {
           "sum": 20,
@@ -684,8 +684,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 4961,
-          "coverage": 12
+          "sum": 5323,
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 5731,
@@ -720,8 +720,8 @@
           "coverage": 12
         },
         "gaziantep": {
-          "sum": 4796,
-          "coverage": 10
+          "sum": 5249,
+          "coverage": 11
         },
         "corum": {
           "sum": 5491,
@@ -761,8 +761,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 4095,
-          "coverage": 12
+          "sum": 4381,
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 4957,
@@ -797,8 +797,8 @@
           "coverage": 12
         },
         "gaziantep": {
-          "sum": 4043,
-          "coverage": 10
+          "sum": 4423,
+          "coverage": 11
         },
         "corum": {
           "sum": 4641,
@@ -915,8 +915,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 29,
-          "coverage": 12
+          "sum": 33,
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 29,
@@ -951,8 +951,8 @@
           "coverage": 12
         },
         "gaziantep": {
-          "sum": 23,
-          "coverage": 10
+          "sum": 27,
+          "coverage": 11
         },
         "corum": {
           "sum": 37,
@@ -992,8 +992,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 170,
-          "coverage": 12
+          "sum": 184,
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 135,
@@ -1028,8 +1028,8 @@
           "coverage": 12
         },
         "gaziantep": {
-          "sum": 119,
-          "coverage": 10
+          "sum": 129,
+          "coverage": 11
         },
         "corum": {
           "sum": 152,
@@ -1069,8 +1069,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 35,
-          "coverage": 12
+          "sum": 37,
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 17,
@@ -1105,8 +1105,8 @@
           "coverage": 11
         },
         "gaziantep": {
-          "sum": 19,
-          "coverage": 10
+          "sum": 20,
+          "coverage": 11
         },
         "corum": {
           "sum": 24,
@@ -1224,7 +1224,7 @@
       "values": {
         "amed": {
           "sum": 3,
-          "coverage": 12
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 4,
@@ -1260,7 +1260,7 @@
         },
         "gaziantep": {
           "sum": 2,
-          "coverage": 12
+          "coverage": 13
         },
         "corum": {
           "sum": 2,
@@ -1300,8 +1300,8 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 126,
-          "coverage": 12
+          "sum": 149,
+          "coverage": 13
         },
         "galatasaray": {
           "sum": 134,
@@ -1336,8 +1336,8 @@
           "coverage": 12
         },
         "gaziantep": {
-          "sum": 121,
-          "coverage": 10
+          "sum": 131,
+          "coverage": 11
         },
         "corum": {
           "sum": 189,
@@ -1378,18 +1378,18 @@
     {
       "id": "pas-var-puan-yok",
       "team_id": "gaziantep",
-      "passes": 4796,
+      "passes": 5249,
       "points": 4,
-      "coverage": 10,
-      "played": 12
+      "coverage": 11,
+      "played": 13
     },
     {
       "id": "sut-cok-gol-nerede",
       "team_id": "gaziantep",
-      "shots": 142,
-      "goals": 5,
-      "coverage": 10,
-      "played": 12
+      "shots": 165,
+      "goals": 6,
+      "coverage": 11,
+      "played": 13
     },
     {
       "id": "evde-aslan",
