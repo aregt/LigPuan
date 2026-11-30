@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "league": "Türkiye Süper Lig",
-  "generated_at": "2026-11-29T17:21:16+00:00",
-  "match_count": 114,
+  "generated_at": "2026-11-30T02:30:09+00:00",
+  "match_count": 115,
   "coverage_total": 13,
   "source_kind": "provider",
   "latest_round": 13,
-  "latest_round_match_count": 6,
+  "latest_round_match_count": 7,
   "teams": [
     {
       "id": "amed",
@@ -175,6 +175,20 @@
       "rank": 4
     },
     {
+      "team_id": "fenerbahce",
+      "name": "Fenerbahçe",
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "goals_for": 34,
+      "goals_against": 12,
+      "average": 22,
+      "points": 23,
+      "points_deduction": 0,
+      "rank": 5
+    },
+    {
       "team_id": "basaksehir",
       "name": "İstanbul Başakşehir",
       "played": 13,
@@ -186,7 +200,7 @@
       "average": 8,
       "points": 23,
       "points_deduction": 0,
-      "rank": 5
+      "rank": 6
     },
     {
       "team_id": "kasimpasa",
@@ -200,7 +214,7 @@
       "average": 6,
       "points": 23,
       "points_deduction": 0,
-      "rank": 6
+      "rank": 7
     },
     {
       "team_id": "kocaeli",
@@ -213,20 +227,6 @@
       "goals_against": 11,
       "average": 5,
       "points": 23,
-      "points_deduction": 0,
-      "rank": 7
-    },
-    {
-      "team_id": "fenerbahce",
-      "name": "Fenerbahçe",
-      "played": 12,
-      "won": 6,
-      "drawn": 2,
-      "lost": 4,
-      "goals_for": 31,
-      "goals_against": 12,
-      "average": 19,
-      "points": 20,
       "points_deduction": 0,
       "rank": 8
     },
@@ -273,20 +273,6 @@
       "rank": 11
     },
     {
-      "team_id": "erzurum",
-      "name": "Erzurumspor FK",
-      "played": 12,
-      "won": 4,
-      "drawn": 2,
-      "lost": 6,
-      "goals_for": 10,
-      "goals_against": 18,
-      "average": -8,
-      "points": 14,
-      "points_deduction": 0,
-      "rank": 12
-    },
-    {
       "team_id": "gencler",
       "name": "Gençlerbirliği",
       "played": 13,
@@ -296,6 +282,20 @@
       "goals_for": 14,
       "goals_against": 24,
       "average": -10,
+      "points": 14,
+      "points_deduction": 0,
+      "rank": 12
+    },
+    {
+      "team_id": "erzurum",
+      "name": "Erzurumspor FK",
+      "played": 13,
+      "won": 4,
+      "drawn": 2,
+      "lost": 7,
+      "goals_for": 10,
+      "goals_against": 21,
+      "average": -11,
       "points": 14,
       "points_deduction": 0,
       "rank": 13
@@ -396,8 +396,8 @@
           "coverage": 12
         },
         "fenerbahce": {
-          "sum": 177,
-          "coverage": 11
+          "sum": 205,
+          "coverage": 12
         },
         "trabzon": {
           "sum": 188,
@@ -428,8 +428,8 @@
           "coverage": 13
         },
         "erzurum": {
-          "sum": 115,
-          "coverage": 11
+          "sum": 118,
+          "coverage": 12
         },
         "konya": {
           "sum": 136,
@@ -473,8 +473,8 @@
           "coverage": 12
         },
         "fenerbahce": {
-          "sum": 74,
-          "coverage": 11
+          "sum": 84,
+          "coverage": 12
         },
         "trabzon": {
           "sum": 81,
@@ -506,7 +506,7 @@
         },
         "erzurum": {
           "sum": 38,
-          "coverage": 11
+          "coverage": 12
         },
         "konya": {
           "sum": 43,
@@ -550,8 +550,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 58,
-          "coverage": 11
+          "sum": 69,
+          "coverage": 12
         },
         "trabzon": {
           "sum": 66,
@@ -583,7 +583,7 @@
         },
         "erzurum": {
           "sum": 37,
-          "coverage": 11
+          "coverage": 12
         },
         "konya": {
           "sum": 37,
@@ -627,8 +627,8 @@
           "coverage": 12
         },
         "fenerbahce": {
-          "sum": 23,
-          "coverage": 11
+          "sum": 25,
+          "coverage": 12
         },
         "trabzon": {
           "sum": 28,
@@ -659,8 +659,8 @@
           "coverage": 13
         },
         "erzurum": {
-          "sum": 14,
-          "coverage": 11
+          "sum": 15,
+          "coverage": 12
         },
         "konya": {
           "sum": 26,
@@ -704,8 +704,8 @@
           "coverage": 12
         },
         "fenerbahce": {
-          "sum": 5267,
-          "coverage": 11
+          "sum": 6012,
+          "coverage": 12
         },
         "trabzon": {
           "sum": 5833,
@@ -736,8 +736,8 @@
           "coverage": 13
         },
         "erzurum": {
-          "sum": 4564,
-          "coverage": 11
+          "sum": 4874,
+          "coverage": 12
         },
         "konya": {
           "sum": 5106,
@@ -781,8 +781,8 @@
           "coverage": 12
         },
         "fenerbahce": {
-          "sum": 4551,
-          "coverage": 11
+          "sum": 5227,
+          "coverage": 12
         },
         "trabzon": {
           "sum": 5048,
@@ -813,8 +813,8 @@
           "coverage": 13
         },
         "erzurum": {
-          "sum": 3768,
-          "coverage": 11
+          "sum": 3996,
+          "coverage": 12
         },
         "konya": {
           "sum": 4188,
@@ -936,7 +936,7 @@
         },
         "fenerbahce": {
           "sum": 48,
-          "coverage": 11
+          "coverage": 12
         },
         "trabzon": {
           "sum": 46,
@@ -967,8 +967,8 @@
           "coverage": 13
         },
         "erzurum": {
-          "sum": 31,
-          "coverage": 11
+          "sum": 38,
+          "coverage": 12
         },
         "konya": {
           "sum": 39,
@@ -1012,8 +1012,8 @@
           "coverage": 12
         },
         "fenerbahce": {
-          "sum": 144,
-          "coverage": 11
+          "sum": 156,
+          "coverage": 12
         },
         "trabzon": {
           "sum": 124,
@@ -1044,8 +1044,8 @@
           "coverage": 13
         },
         "erzurum": {
-          "sum": 133,
-          "coverage": 11
+          "sum": 144,
+          "coverage": 12
         },
         "konya": {
           "sum": 156,
@@ -1090,7 +1090,7 @@
         },
         "fenerbahce": {
           "sum": 22,
-          "coverage": 10
+          "coverage": 11
         },
         "trabzon": {
           "sum": 19,
@@ -1121,8 +1121,8 @@
           "coverage": 13
         },
         "erzurum": {
-          "sum": 18,
-          "coverage": 11
+          "sum": 19,
+          "coverage": 12
         },
         "konya": {
           "sum": 27,
@@ -1243,8 +1243,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 6,
-          "coverage": 12
+          "sum": 7,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 7,
@@ -1276,7 +1276,7 @@
         },
         "erzurum": {
           "sum": 4,
-          "coverage": 12
+          "coverage": 13
         },
         "konya": {
           "sum": 4,
@@ -1320,8 +1320,8 @@
           "coverage": 12
         },
         "fenerbahce": {
-          "sum": 165,
-          "coverage": 11
+          "sum": 168,
+          "coverage": 12
         },
         "trabzon": {
           "sum": 158,
@@ -1352,8 +1352,8 @@
           "coverage": 13
         },
         "erzurum": {
-          "sum": 148,
-          "coverage": 11
+          "sum": 176,
+          "coverage": 12
         },
         "konya": {
           "sum": 163,

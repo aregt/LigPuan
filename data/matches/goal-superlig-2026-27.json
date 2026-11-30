@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 114,
+  "match_count": 115,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -4070,6 +4070,42 @@
       },
       "half_time_home_goals": 0,
       "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74ja3kozqdqu071ho3ap27",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-29",
+      "home_team_id": "fenerbahce",
+      "away_team_id": "erzurum",
+      "home_goals": 3,
+      "away_goals": 0,
+      "stats": {
+        "fenerbahce": {
+          "corners": 11,
+          "shots": 28,
+          "shots_on_target": 10,
+          "fouls": 12,
+          "offsides": 2,
+          "yellow_cards": 0,
+          "saves": 0,
+          "passes": 745,
+          "accurate_passes": 676
+        },
+        "erzurum": {
+          "corners": 0,
+          "shots": 3,
+          "shots_on_target": 0,
+          "fouls": 11,
+          "offsides": 1,
+          "yellow_cards": 1,
+          "saves": 7,
+          "passes": 310,
+          "accurate_passes": 228
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 0
     }
   ]
 }
