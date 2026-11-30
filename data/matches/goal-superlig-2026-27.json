@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 115,
+  "match_count": 117,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -4102,6 +4102,78 @@
           "saves": 7,
           "passes": 310,
           "accurate_passes": 228
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74je3tp14zqu07hjuvrocx",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-30",
+      "home_team_id": "besiktas",
+      "away_team_id": "galatasaray",
+      "home_goals": 1,
+      "away_goals": 1,
+      "stats": {
+        "besiktas": {
+          "corners": 3,
+          "shots": 12,
+          "shots_on_target": 5,
+          "fouls": 18,
+          "offsides": 7,
+          "yellow_cards": 2,
+          "saves": 2,
+          "passes": 392,
+          "accurate_passes": 309
+        },
+        "galatasaray": {
+          "corners": 1,
+          "shots": 11,
+          "shots_on_target": 3,
+          "fouls": 17,
+          "offsides": 0,
+          "yellow_cards": 3,
+          "saves": 4,
+          "passes": 371,
+          "accurate_passes": 279
+        }
+      },
+      "half_time_home_goals": 1,
+      "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74je2cp14nqu07tnk1xy5o",
+      "provider": "goal_api",
+      "round": 13,
+      "date": "2026-11-30",
+      "home_team_id": "goztepe",
+      "away_team_id": "trabzon",
+      "home_goals": 0,
+      "away_goals": 1,
+      "stats": {
+        "goztepe": {
+          "corners": 10,
+          "shots": 17,
+          "shots_on_target": 7,
+          "fouls": 18,
+          "offsides": 3,
+          "yellow_cards": 2,
+          "saves": 5,
+          "passes": 356,
+          "accurate_passes": 274
+        },
+        "trabzon": {
+          "corners": 5,
+          "shots": 12,
+          "shots_on_target": 6,
+          "fouls": 8,
+          "offsides": 1,
+          "yellow_cards": 1,
+          "saves": 7,
+          "passes": 358,
+          "accurate_passes": 285
         }
       },
       "half_time_home_goals": 0,

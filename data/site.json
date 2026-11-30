@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "league": "Türkiye Süper Lig",
-  "generated_at": "2026-11-30T02:30:09+00:00",
-  "match_count": 115,
+  "generated_at": "2026-11-30T21:50:35+00:00",
+  "match_count": 117,
   "coverage_total": 13,
   "source_kind": "provider",
   "latest_round": 13,
-  "latest_round_match_count": 7,
+  "latest_round_match_count": 9,
   "teams": [
     {
       "id": "amed",
@@ -121,30 +121,44 @@
     {
       "team_id": "galatasaray",
       "name": "Galatasaray",
-      "played": 12,
+      "played": 13,
       "won": 10,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 1,
-      "goals_for": 29,
-      "goals_against": 16,
+      "goals_for": 30,
+      "goals_against": 17,
       "average": 13,
-      "points": 31,
+      "points": 32,
       "points_deduction": 0,
       "rank": 1
     },
     {
       "team_id": "trabzon",
       "name": "Trabzonspor",
-      "played": 12,
-      "won": 9,
+      "played": 13,
+      "won": 10,
       "drawn": 1,
       "lost": 2,
-      "goals_for": 27,
+      "goals_for": 28,
       "goals_against": 8,
-      "average": 19,
-      "points": 28,
+      "average": 20,
+      "points": 31,
       "points_deduction": 0,
       "rank": 2
+    },
+    {
+      "team_id": "besiktas",
+      "name": "Beşiktaş",
+      "played": 13,
+      "won": 8,
+      "drawn": 2,
+      "lost": 3,
+      "goals_for": 28,
+      "goals_against": 15,
+      "average": 13,
+      "points": 26,
+      "points_deduction": 0,
+      "rank": 3
     },
     {
       "team_id": "amed",
@@ -157,20 +171,6 @@
       "goals_against": 18,
       "average": 12,
       "points": 26,
-      "points_deduction": 0,
-      "rank": 3
-    },
-    {
-      "team_id": "besiktas",
-      "name": "Beşiktaş",
-      "played": 12,
-      "won": 8,
-      "drawn": 1,
-      "lost": 3,
-      "goals_for": 27,
-      "goals_against": 14,
-      "average": 13,
-      "points": 25,
       "points_deduction": 0,
       "rank": 4
     },
@@ -247,13 +247,13 @@
     {
       "team_id": "goztepe",
       "name": "Göztepe",
-      "played": 12,
+      "played": 13,
       "won": 5,
       "drawn": 3,
-      "lost": 4,
+      "lost": 5,
       "goals_for": 23,
-      "goals_against": 19,
-      "average": 4,
+      "goals_against": 20,
+      "average": 3,
       "points": 18,
       "points_deduction": 0,
       "rank": 10
@@ -380,12 +380,12 @@
           "coverage": 13
         },
         "galatasaray": {
-          "sum": 246,
-          "coverage": 12
+          "sum": 257,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 182,
-          "coverage": 11
+          "sum": 194,
+          "coverage": 12
         },
         "kocaeli": {
           "sum": 167,
@@ -400,8 +400,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 188,
-          "coverage": 12
+          "sum": 200,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 166,
@@ -440,8 +440,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 167,
-          "coverage": 11
+          "sum": 184,
+          "coverage": 12
         },
         "eyup": {
           "sum": 134,
@@ -457,12 +457,12 @@
           "coverage": 13
         },
         "galatasaray": {
-          "sum": 87,
-          "coverage": 12
+          "sum": 90,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 72,
-          "coverage": 11
+          "sum": 77,
+          "coverage": 12
         },
         "kocaeli": {
           "sum": 57,
@@ -477,8 +477,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 81,
-          "coverage": 12
+          "sum": 87,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 57,
@@ -517,8 +517,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 62,
-          "coverage": 11
+          "sum": 69,
+          "coverage": 12
         },
         "eyup": {
           "sum": 41,
@@ -534,12 +534,12 @@
           "coverage": 12
         },
         "galatasaray": {
-          "sum": 87,
-          "coverage": 12
+          "sum": 88,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 74,
-          "coverage": 12
+          "sum": 77,
+          "coverage": 13
         },
         "kocaeli": {
           "sum": 50,
@@ -554,8 +554,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 66,
-          "coverage": 12
+          "sum": 71,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 51,
@@ -594,8 +594,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 50,
-          "coverage": 10
+          "sum": 60,
+          "coverage": 11
         },
         "eyup": {
           "sum": 46,
@@ -612,11 +612,11 @@
         },
         "galatasaray": {
           "sum": 29,
-          "coverage": 12
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 38,
-          "coverage": 10
+          "sum": 45,
+          "coverage": 11
         },
         "kocaeli": {
           "sum": 27,
@@ -631,8 +631,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 28,
-          "coverage": 12
+          "sum": 29,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 14,
@@ -671,8 +671,8 @@
           "coverage": 12
         },
         "goztepe": {
-          "sum": 26,
-          "coverage": 11
+          "sum": 29,
+          "coverage": 12
         },
         "eyup": {
           "sum": 13,
@@ -688,12 +688,12 @@
           "coverage": 13
         },
         "galatasaray": {
-          "sum": 5731,
-          "coverage": 12
+          "sum": 6102,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 5436,
-          "coverage": 11
+          "sum": 5828,
+          "coverage": 12
         },
         "kocaeli": {
           "sum": 5192,
@@ -708,8 +708,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 5833,
-          "coverage": 12
+          "sum": 6191,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 4736,
@@ -748,8 +748,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 3222,
-          "coverage": 11
+          "sum": 3578,
+          "coverage": 12
         },
         "eyup": {
           "sum": 5254,
@@ -765,12 +765,12 @@
           "coverage": 13
         },
         "galatasaray": {
-          "sum": 4957,
-          "coverage": 12
+          "sum": 5236,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 4661,
-          "coverage": 11
+          "sum": 4970,
+          "coverage": 12
         },
         "kocaeli": {
           "sum": 4133,
@@ -785,8 +785,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 5048,
-          "coverage": 12
+          "sum": 5333,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 3725,
@@ -825,8 +825,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 2266,
-          "coverage": 11
+          "sum": 2540,
+          "coverage": 12
         },
         "eyup": {
           "sum": 4441,
@@ -919,12 +919,12 @@
           "coverage": 13
         },
         "galatasaray": {
-          "sum": 29,
-          "coverage": 12
+          "sum": 33,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 34,
-          "coverage": 11
+          "sum": 36,
+          "coverage": 12
         },
         "kocaeli": {
           "sum": 39,
@@ -939,8 +939,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 46,
-          "coverage": 12
+          "sum": 53,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 43,
@@ -979,8 +979,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 38,
-          "coverage": 11
+          "sum": 43,
+          "coverage": 12
         },
         "eyup": {
           "sum": 42,
@@ -996,12 +996,12 @@
           "coverage": 13
         },
         "galatasaray": {
-          "sum": 135,
-          "coverage": 12
+          "sum": 152,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 157,
-          "coverage": 11
+          "sum": 175,
+          "coverage": 12
         },
         "kocaeli": {
           "sum": 173,
@@ -1016,8 +1016,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 124,
-          "coverage": 12
+          "sum": 132,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 213,
@@ -1056,8 +1056,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 174,
-          "coverage": 11
+          "sum": 192,
+          "coverage": 12
         },
         "eyup": {
           "sum": 131,
@@ -1073,12 +1073,12 @@
           "coverage": 13
         },
         "galatasaray": {
-          "sum": 17,
-          "coverage": 12
+          "sum": 20,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 25,
-          "coverage": 10
+          "sum": 27,
+          "coverage": 11
         },
         "kocaeli": {
           "sum": 30,
@@ -1093,8 +1093,8 @@
           "coverage": 11
         },
         "trabzon": {
-          "sum": 19,
-          "coverage": 12
+          "sum": 20,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 34,
@@ -1133,8 +1133,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 26,
-          "coverage": 11
+          "sum": 28,
+          "coverage": 12
         },
         "eyup": {
           "sum": 16,
@@ -1228,11 +1228,11 @@
         },
         "galatasaray": {
           "sum": 4,
-          "coverage": 12
+          "coverage": 13
         },
         "besiktas": {
           "sum": 4,
-          "coverage": 12
+          "coverage": 13
         },
         "kocaeli": {
           "sum": 6,
@@ -1247,8 +1247,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 7,
-          "coverage": 12
+          "sum": 8,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 4,
@@ -1288,7 +1288,7 @@
         },
         "goztepe": {
           "sum": 3,
-          "coverage": 12
+          "coverage": 13
         },
         "eyup": {
           "sum": 0,
@@ -1304,12 +1304,12 @@
           "coverage": 13
         },
         "galatasaray": {
-          "sum": 134,
-          "coverage": 12
+          "sum": 146,
+          "coverage": 13
         },
         "besiktas": {
-          "sum": 105,
-          "coverage": 11
+          "sum": 116,
+          "coverage": 12
         },
         "kocaeli": {
           "sum": 184,
@@ -1324,8 +1324,8 @@
           "coverage": 12
         },
         "trabzon": {
-          "sum": 158,
-          "coverage": 12
+          "sum": 175,
+          "coverage": 13
         },
         "kasimpasa": {
           "sum": 177,
@@ -1364,8 +1364,8 @@
           "coverage": 13
         },
         "goztepe": {
-          "sum": 177,
-          "coverage": 11
+          "sum": 189,
+          "coverage": 12
         },
         "eyup": {
           "sum": 190,
@@ -1394,8 +1394,8 @@
     {
       "id": "evde-aslan",
       "team_id": "besiktas",
-      "home_points": 18,
-      "home_games": 6,
+      "home_points": 19,
+      "home_games": 7,
       "away_points": 7,
       "away_games": 6
     },
