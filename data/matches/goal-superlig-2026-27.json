@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 117,
+  "match_count": 120,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -4177,6 +4177,116 @@
         }
       },
       "half_time_home_goals": 0,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74jk2ep31hqu07fd9bf8sg",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-05",
+      "home_team_id": "amed",
+      "away_team_id": "alanya",
+      "home_goals": 1,
+      "away_goals": 1,
+      "stats": {
+        "amed": {
+          "corners": 9,
+          "shots": 13,
+          "shots_on_target": 2,
+          "fouls": 18,
+          "offsides": 5,
+          "yellow_cards": 6,
+          "saves": 3,
+          "passes": 560,
+          "accurate_passes": 481
+        },
+        "alanya": {
+          "corners": 2,
+          "shots": 8,
+          "shots_on_target": 4,
+          "fouls": 13,
+          "offsides": 2,
+          "yellow_cards": 5,
+          "saves": 1,
+          "passes": 270,
+          "accurate_passes": 190
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74jioyp2mwqu07q2jkysas",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-05",
+      "home_team_id": "konya",
+      "away_team_id": "gaziantep",
+      "home_goals": 2,
+      "away_goals": 0,
+      "stats": {
+        "konya": {
+          "corners": 3,
+          "shots": 14,
+          "shots_on_target": 3,
+          "fouls": 12,
+          "offsides": 1,
+          "yellow_cards": 2,
+          "saves": 2,
+          "passes": 430,
+          "accurate_passes": 365
+        },
+        "gaziantep": {
+          "corners": 8,
+          "shots": 17,
+          "shots_on_target": 2,
+          "fouls": 9,
+          "offsides": 0,
+          "yellow_cards": 1,
+          "saves": 1,
+          "passes": 363,
+          "accurate_passes": 285
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74jhg4p29vqu07sdnb8diy",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-04",
+      "home_team_id": "galatasaray",
+      "away_team_id": "rize",
+      "home_goals": 3,
+      "away_goals": 2,
+      "stats": {
+        "galatasaray": {
+          "corners": 7,
+          "possession": 56.0,
+          "shots": 14,
+          "shots_on_target": 5,
+          "fouls": 17,
+          "offsides": 0,
+          "yellow_cards": 2,
+          "saves": 5,
+          "passes": 446,
+          "accurate_passes": 376
+        },
+        "rize": {
+          "corners": 5,
+          "possession": 44.0,
+          "shots": 13,
+          "shots_on_target": 7,
+          "fouls": 13,
+          "offsides": 2,
+          "yellow_cards": 1,
+          "saves": 2,
+          "passes": 341,
+          "accurate_passes": 273
+        }
+      },
+      "half_time_home_goals": 2,
       "half_time_away_goals": 0
     }
   ]
