@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 121,
+  "match_count": 124,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -4323,6 +4323,118 @@
         }
       },
       "half_time_home_goals": 1,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74jqvgp57qqu07vnlq5qxc",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-06",
+      "home_team_id": "besiktas",
+      "away_team_id": "samsun",
+      "home_goals": 6,
+      "away_goals": 2,
+      "stats": {
+        "besiktas": {
+          "corners": 11,
+          "shots": 26,
+          "shots_on_target": 14,
+          "fouls": 14,
+          "offsides": 3,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 2,
+          "passes": 639,
+          "accurate_passes": 569
+        },
+        "samsun": {
+          "corners": 2,
+          "shots": 7,
+          "shots_on_target": 4,
+          "fouls": 10,
+          "offsides": 1,
+          "yellow_cards": 2,
+          "red_cards": 1,
+          "saves": 8,
+          "passes": 251,
+          "accurate_passes": 189
+        }
+      },
+      "half_time_home_goals": 1,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74jqvip57squ070q82h9f8",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-06",
+      "home_team_id": "gencler",
+      "away_team_id": "eyup",
+      "home_goals": 0,
+      "away_goals": 0,
+      "stats": {
+        "gencler": {
+          "corners": 10,
+          "shots": 17,
+          "shots_on_target": 3,
+          "fouls": 14,
+          "offsides": 3,
+          "yellow_cards": 4,
+          "red_cards": 0,
+          "saves": 2,
+          "passes": 503,
+          "accurate_passes": 427
+        },
+        "eyup": {
+          "corners": 4,
+          "shots": 9,
+          "shots_on_target": 2,
+          "fouls": 8,
+          "offsides": 1,
+          "yellow_cards": 4,
+          "red_cards": 1,
+          "saves": 3,
+          "passes": 292,
+          "accurate_passes": 198
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74jpybp4xzqu0746xwed5d",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-06",
+      "home_team_id": "erzurum",
+      "away_team_id": "kocaeli",
+      "home_goals": 2,
+      "away_goals": 2,
+      "stats": {
+        "erzurum": {
+          "corners": 5,
+          "shots": 10,
+          "shots_on_target": 6,
+          "fouls": 15,
+          "offsides": 1,
+          "yellow_cards": 2,
+          "saves": 6,
+          "passes": 489,
+          "accurate_passes": 415
+        },
+        "kocaeli": {
+          "corners": 6,
+          "shots": 15,
+          "shots_on_target": 8,
+          "fouls": 11,
+          "offsides": 1,
+          "yellow_cards": 2,
+          "saves": 3,
+          "passes": 344,
+          "accurate_passes": 281
+        }
+      },
+      "half_time_home_goals": 0,
       "half_time_away_goals": 0
     }
   ]
