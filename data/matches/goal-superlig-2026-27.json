@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 120,
+  "match_count": 121,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -4287,6 +4287,42 @@
         }
       },
       "half_time_home_goals": 2,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74jnrcp48zqu07fws38pq6",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-05",
+      "home_team_id": "basaksehir",
+      "away_team_id": "fenerbahce",
+      "home_goals": 2,
+      "away_goals": 2,
+      "stats": {
+        "basaksehir": {
+          "corners": 5,
+          "shots": 14,
+          "shots_on_target": 7,
+          "fouls": 11,
+          "offsides": 2,
+          "yellow_cards": 4,
+          "saves": 8,
+          "passes": 282,
+          "accurate_passes": 221
+        },
+        "fenerbahce": {
+          "corners": 9,
+          "shots": 29,
+          "shots_on_target": 10,
+          "fouls": 6,
+          "offsides": 2,
+          "yellow_cards": 0,
+          "saves": 6,
+          "passes": 539,
+          "accurate_passes": 470
+        }
+      },
+      "half_time_home_goals": 1,
       "half_time_away_goals": 0
     }
   ]

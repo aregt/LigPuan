@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "league": "Türkiye Süper Lig",
-  "generated_at": "2026-12-05T17:38:06+00:00",
-  "match_count": 120,
+  "generated_at": "2026-12-06T02:06:58+00:00",
+  "match_count": 121,
   "coverage_total": 14,
   "source_kind": "provider",
   "latest_round": 14,
-  "latest_round_match_count": 3,
+  "latest_round_match_count": 4,
   "teams": [
     {
       "id": "amed",
@@ -177,28 +177,28 @@
     {
       "team_id": "fenerbahce",
       "name": "Fenerbahçe",
-      "played": 13,
+      "played": 14,
       "won": 7,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 4,
-      "goals_for": 34,
-      "goals_against": 12,
+      "goals_for": 36,
+      "goals_against": 14,
       "average": 22,
-      "points": 23,
+      "points": 24,
       "points_deduction": 0,
       "rank": 5
     },
     {
       "team_id": "basaksehir",
       "name": "İstanbul Başakşehir",
-      "played": 13,
+      "played": 14,
       "won": 7,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 4,
-      "goals_for": 28,
-      "goals_against": 20,
+      "goals_for": 30,
+      "goals_against": 22,
       "average": 8,
-      "points": 23,
+      "points": 24,
       "points_deduction": 0,
       "rank": 6
     },
@@ -396,8 +396,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 205,
-          "coverage": 12
+          "sum": 234,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 200,
@@ -420,8 +420,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 181,
-          "coverage": 13
+          "sum": 195,
+          "coverage": 14
         },
         "gencler": {
           "sum": 145,
@@ -473,8 +473,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 84,
-          "coverage": 12
+          "sum": 94,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 87,
@@ -497,8 +497,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 61,
-          "coverage": 13
+          "sum": 68,
+          "coverage": 14
         },
         "gencler": {
           "sum": 45,
@@ -550,8 +550,8 @@
           "coverage": 14
         },
         "fenerbahce": {
-          "sum": 69,
-          "coverage": 12
+          "sum": 78,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 71,
@@ -574,8 +574,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 59,
-          "coverage": 12
+          "sum": 64,
+          "coverage": 13
         },
         "gencler": {
           "sum": 46,
@@ -627,8 +627,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 25,
-          "coverage": 12
+          "sum": 27,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 29,
@@ -651,8 +651,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 17,
-          "coverage": 13
+          "sum": 19,
+          "coverage": 14
         },
         "gencler": {
           "sum": 25,
@@ -704,8 +704,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 6012,
-          "coverage": 12
+          "sum": 6551,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 6191,
@@ -728,8 +728,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 5890,
-          "coverage": 13
+          "sum": 6172,
+          "coverage": 14
         },
         "gencler": {
           "sum": 4275,
@@ -781,8 +781,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 5227,
-          "coverage": 12
+          "sum": 5697,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 5333,
@@ -805,8 +805,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 4955,
-          "coverage": 13
+          "sum": 5176,
+          "coverage": 14
         },
         "gencler": {
           "sum": 3285,
@@ -935,8 +935,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 48,
-          "coverage": 12
+          "sum": 54,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 53,
@@ -959,8 +959,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 34,
-          "coverage": 13
+          "sum": 42,
+          "coverage": 14
         },
         "gencler": {
           "sum": 59,
@@ -1012,8 +1012,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 156,
-          "coverage": 12
+          "sum": 162,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 132,
@@ -1036,8 +1036,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 169,
-          "coverage": 13
+          "sum": 180,
+          "coverage": 14
         },
         "gencler": {
           "sum": 184,
@@ -1090,7 +1090,7 @@
         },
         "fenerbahce": {
           "sum": 22,
-          "coverage": 11
+          "coverage": 12
         },
         "trabzon": {
           "sum": 20,
@@ -1113,8 +1113,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 23,
-          "coverage": 12
+          "sum": 27,
+          "coverage": 13
         },
         "gencler": {
           "sum": 26,
@@ -1244,7 +1244,7 @@
         },
         "fenerbahce": {
           "sum": 7,
-          "coverage": 13
+          "coverage": 14
         },
         "trabzon": {
           "sum": 8,
@@ -1268,7 +1268,7 @@
         },
         "basaksehir": {
           "sum": 3,
-          "coverage": 13
+          "coverage": 14
         },
         "gencler": {
           "sum": 3,
@@ -1320,8 +1320,8 @@
           "coverage": 13
         },
         "fenerbahce": {
-          "sum": 168,
-          "coverage": 12
+          "sum": 182,
+          "coverage": 13
         },
         "trabzon": {
           "sum": 175,
@@ -1344,8 +1344,8 @@
           "coverage": 13
         },
         "basaksehir": {
-          "sum": 162,
-          "coverage": 13
+          "sum": 191,
+          "coverage": 14
         },
         "gencler": {
           "sum": 220,
