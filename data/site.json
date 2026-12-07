@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "league": "Türkiye Süper Lig",
-  "generated_at": "2026-12-06T17:35:29+00:00",
-  "match_count": 124,
+  "generated_at": "2026-12-07T02:18:30+00:00",
+  "match_count": 125,
   "coverage_total": 14,
   "source_kind": "provider",
   "latest_round": 14,
-  "latest_round_match_count": 7,
+  "latest_round_match_count": 8,
   "teams": [
     {
       "id": "amed",
@@ -135,14 +135,14 @@
     {
       "team_id": "trabzon",
       "name": "Trabzonspor",
-      "played": 13,
-      "won": 10,
+      "played": 14,
+      "won": 11,
       "drawn": 1,
       "lost": 2,
-      "goals_for": 28,
+      "goals_for": 31,
       "goals_against": 8,
-      "average": 20,
-      "points": 31,
+      "average": 23,
+      "points": 34,
       "points_deduction": 0,
       "rank": 2
     },
@@ -261,13 +261,13 @@
     {
       "team_id": "corum",
       "name": "Çorum",
-      "played": 13,
+      "played": 14,
       "won": 5,
       "drawn": 1,
-      "lost": 7,
+      "lost": 8,
       "goals_for": 23,
-      "goals_against": 26,
-      "average": -3,
+      "goals_against": 29,
+      "average": -6,
       "points": 16,
       "points_deduction": 0,
       "rank": 11
@@ -400,8 +400,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 200,
-          "coverage": 13
+          "sum": 216,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 166,
@@ -416,8 +416,8 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 165,
-          "coverage": 13
+          "sum": 184,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 195,
@@ -477,8 +477,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 87,
-          "coverage": 13
+          "sum": 91,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 57,
@@ -493,8 +493,8 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 61,
-          "coverage": 13
+          "sum": 66,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 68,
@@ -554,8 +554,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 71,
-          "coverage": 13
+          "sum": 74,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 51,
@@ -570,8 +570,8 @@
           "coverage": 13
         },
         "corum": {
-          "sum": 52,
-          "coverage": 13
+          "sum": 55,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 64,
@@ -631,8 +631,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 29,
-          "coverage": 13
+          "sum": 32,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 14,
@@ -647,8 +647,8 @@
           "coverage": 11
         },
         "corum": {
-          "sum": 20,
-          "coverage": 13
+          "sum": 21,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 19,
@@ -708,8 +708,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 6191,
-          "coverage": 13
+          "sum": 6699,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 4736,
@@ -724,8 +724,8 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 6063,
-          "coverage": 13
+          "sum": 6536,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 6172,
@@ -785,8 +785,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 5333,
-          "coverage": 13
+          "sum": 5772,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 3725,
@@ -801,8 +801,8 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 5131,
-          "coverage": 13
+          "sum": 5536,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 5176,
@@ -939,8 +939,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 53,
-          "coverage": 13
+          "sum": 58,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 43,
@@ -955,8 +955,8 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 38,
-          "coverage": 13
+          "sum": 39,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 42,
@@ -1016,8 +1016,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 132,
-          "coverage": 13
+          "sum": 140,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 213,
@@ -1032,8 +1032,8 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 168,
-          "coverage": 13
+          "sum": 184,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 180,
@@ -1094,7 +1094,7 @@
         },
         "trabzon": {
           "sum": 20,
-          "coverage": 13
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 34,
@@ -1109,8 +1109,8 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 26,
-          "coverage": 13
+          "sum": 28,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 27,
@@ -1247,8 +1247,8 @@
           "coverage": 14
         },
         "trabzon": {
-          "sum": 8,
-          "coverage": 13
+          "sum": 9,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 4,
@@ -1264,7 +1264,7 @@
         },
         "corum": {
           "sum": 2,
-          "coverage": 13
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 3,
@@ -1324,8 +1324,8 @@
           "coverage": 13
         },
         "trabzon": {
-          "sum": 175,
-          "coverage": 13
+          "sum": 194,
+          "coverage": 14
         },
         "kasimpasa": {
           "sum": 177,
@@ -1340,8 +1340,8 @@
           "coverage": 12
         },
         "corum": {
-          "sum": 201,
-          "coverage": 13
+          "sum": 217,
+          "coverage": 14
         },
         "basaksehir": {
           "sum": 191,

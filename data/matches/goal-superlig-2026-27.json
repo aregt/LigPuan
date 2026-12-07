@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 124,
+  "match_count": 125,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -4435,6 +4435,42 @@
         }
       },
       "half_time_home_goals": 0,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74jtv2p5y0qu0772p6g6s5",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-06",
+      "home_team_id": "trabzon",
+      "away_team_id": "corum",
+      "home_goals": 3,
+      "away_goals": 0,
+      "stats": {
+        "trabzon": {
+          "corners": 3,
+          "shots": 16,
+          "shots_on_target": 4,
+          "fouls": 8,
+          "offsides": 3,
+          "yellow_cards": 0,
+          "saves": 5,
+          "passes": 508,
+          "accurate_passes": 439
+        },
+        "corum": {
+          "corners": 3,
+          "shots": 19,
+          "shots_on_target": 5,
+          "fouls": 16,
+          "offsides": 1,
+          "yellow_cards": 2,
+          "saves": 1,
+          "passes": 473,
+          "accurate_passes": 405
+        }
+      },
+      "half_time_home_goals": 2,
       "half_time_away_goals": 0
     }
   ]
