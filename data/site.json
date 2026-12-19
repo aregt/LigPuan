@@ -1,12 +1,12 @@
 {
   "season": "2026-27",
   "league": "Türkiye Süper Lig",
-  "generated_at": "2026-12-07T02:18:30+00:00",
-  "match_count": 125,
-  "coverage_total": 14,
+  "generated_at": "2026-12-19T00:08:30+00:00",
+  "match_count": 137,
+  "coverage_total": 16,
   "source_kind": "provider",
-  "latest_round": 14,
-  "latest_round_match_count": 8,
+  "latest_round": 16,
+  "latest_round_match_count": 2,
   "teams": [
     {
       "id": "amed",
@@ -121,153 +121,153 @@
     {
       "team_id": "galatasaray",
       "name": "Galatasaray",
-      "played": 14,
-      "won": 11,
+      "played": 15,
+      "won": 12,
       "drawn": 2,
       "lost": 1,
-      "goals_for": 33,
+      "goals_for": 37,
       "goals_against": 19,
-      "average": 14,
-      "points": 35,
+      "average": 18,
+      "points": 38,
       "points_deduction": 0,
       "rank": 1
     },
     {
       "team_id": "trabzon",
       "name": "Trabzonspor",
-      "played": 14,
+      "played": 15,
       "won": 11,
       "drawn": 1,
-      "lost": 2,
-      "goals_for": 31,
-      "goals_against": 8,
-      "average": 23,
+      "lost": 3,
+      "goals_for": 32,
+      "goals_against": 11,
+      "average": 21,
       "points": 34,
       "points_deduction": 0,
       "rank": 2
     },
     {
-      "team_id": "besiktas",
-      "name": "Beşiktaş",
-      "played": 14,
-      "won": 9,
-      "drawn": 2,
+      "team_id": "amed",
+      "name": "Amed",
+      "played": 16,
+      "won": 10,
+      "drawn": 3,
       "lost": 3,
-      "goals_for": 34,
-      "goals_against": 17,
-      "average": 17,
-      "points": 29,
+      "goals_for": 38,
+      "goals_against": 19,
+      "average": 19,
+      "points": 33,
       "points_deduction": 0,
       "rank": 3
     },
     {
-      "team_id": "amed",
-      "name": "Amed",
-      "played": 14,
-      "won": 8,
-      "drawn": 3,
+      "team_id": "besiktas",
+      "name": "Beşiktaş",
+      "played": 15,
+      "won": 10,
+      "drawn": 2,
       "lost": 3,
-      "goals_for": 31,
-      "goals_against": 19,
-      "average": 12,
-      "points": 27,
+      "goals_for": 37,
+      "goals_against": 18,
+      "average": 19,
+      "points": 32,
       "points_deduction": 0,
       "rank": 4
     },
     {
       "team_id": "fenerbahce",
       "name": "Fenerbahçe",
-      "played": 14,
-      "won": 7,
-      "drawn": 3,
+      "played": 16,
+      "won": 8,
+      "drawn": 4,
       "lost": 4,
-      "goals_for": 36,
-      "goals_against": 14,
-      "average": 22,
-      "points": 24,
+      "goals_for": 39,
+      "goals_against": 15,
+      "average": 24,
+      "points": 28,
       "points_deduction": 0,
       "rank": 5
     },
     {
-      "team_id": "basaksehir",
-      "name": "İstanbul Başakşehir",
-      "played": 14,
+      "team_id": "kasimpasa",
+      "name": "Kasımpaşa",
+      "played": 16,
       "won": 7,
-      "drawn": 3,
-      "lost": 4,
-      "goals_for": 30,
-      "goals_against": 22,
-      "average": 8,
-      "points": 24,
+      "drawn": 7,
+      "lost": 2,
+      "goals_for": 23,
+      "goals_against": 16,
+      "average": 7,
+      "points": 28,
       "points_deduction": 0,
       "rank": 6
     },
     {
       "team_id": "kocaeli",
       "name": "Kocaelispor",
-      "played": 14,
-      "won": 7,
+      "played": 15,
+      "won": 8,
       "drawn": 3,
       "lost": 4,
-      "goals_for": 18,
-      "goals_against": 13,
-      "average": 5,
-      "points": 24,
+      "goals_for": 20,
+      "goals_against": 14,
+      "average": 6,
+      "points": 27,
       "points_deduction": 0,
       "rank": 7
     },
     {
-      "team_id": "kasimpasa",
-      "name": "Kasımpaşa",
-      "played": 13,
-      "won": 6,
-      "drawn": 5,
-      "lost": 2,
-      "goals_for": 21,
-      "goals_against": 15,
+      "team_id": "basaksehir",
+      "name": "İstanbul Başakşehir",
+      "played": 15,
+      "won": 7,
+      "drawn": 3,
+      "lost": 5,
+      "goals_for": 30,
+      "goals_against": 24,
       "average": 6,
-      "points": 23,
+      "points": 24,
       "points_deduction": 0,
       "rank": 8
     },
     {
       "team_id": "rize",
       "name": "Rizespor",
-      "played": 14,
-      "won": 6,
+      "played": 15,
+      "won": 7,
       "drawn": 2,
       "lost": 6,
-      "goals_for": 20,
+      "goals_for": 22,
       "goals_against": 21,
-      "average": -1,
-      "points": 20,
+      "average": 1,
+      "points": 23,
       "points_deduction": 0,
       "rank": 9
     },
     {
       "team_id": "goztepe",
       "name": "Göztepe",
-      "played": 13,
-      "won": 5,
-      "drawn": 3,
-      "lost": 5,
-      "goals_for": 23,
-      "goals_against": 20,
-      "average": 3,
-      "points": 18,
+      "played": 16,
+      "won": 6,
+      "drawn": 4,
+      "lost": 6,
+      "goals_for": 27,
+      "goals_against": 25,
+      "average": 2,
+      "points": 22,
       "points_deduction": 0,
       "rank": 10
     },
     {
       "team_id": "corum",
       "name": "Çorum",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 1,
-      "lost": 8,
+      "lost": 9,
       "goals_for": 23,
-      "goals_against": 29,
-      "average": -6,
+      "goals_against": 33,
+      "average": -10,
       "points": 16,
       "points_deduction": 0,
       "rank": 11
@@ -275,13 +275,13 @@
     {
       "team_id": "gencler",
       "name": "Gençlerbirliği",
-      "played": 14,
+      "played": 15,
       "won": 4,
       "drawn": 3,
-      "lost": 7,
-      "goals_for": 14,
-      "goals_against": 24,
-      "average": -10,
+      "lost": 8,
+      "goals_for": 15,
+      "goals_against": 26,
+      "average": -11,
       "points": 15,
       "points_deduction": 0,
       "rank": 12
@@ -289,13 +289,13 @@
     {
       "team_id": "erzurum",
       "name": "Erzurumspor FK",
-      "played": 14,
+      "played": 15,
       "won": 4,
       "drawn": 3,
-      "lost": 7,
+      "lost": 8,
       "goals_for": 12,
-      "goals_against": 23,
-      "average": -11,
+      "goals_against": 24,
+      "average": -12,
       "points": 15,
       "points_deduction": 0,
       "rank": 13
@@ -303,13 +303,13 @@
     {
       "team_id": "konya",
       "name": "Konyaspor",
-      "played": 14,
+      "played": 15,
       "won": 4,
       "drawn": 2,
-      "lost": 8,
-      "goals_for": 12,
-      "goals_against": 19,
-      "average": -7,
+      "lost": 9,
+      "goals_for": 13,
+      "goals_against": 22,
+      "average": -9,
       "points": 14,
       "points_deduction": 0,
       "rank": 14
@@ -317,13 +317,13 @@
     {
       "team_id": "alanya",
       "name": "Alanyaspor",
-      "played": 14,
+      "played": 15,
       "won": 3,
       "drawn": 4,
-      "lost": 7,
-      "goals_for": 12,
-      "goals_against": 23,
-      "average": -11,
+      "lost": 8,
+      "goals_for": 13,
+      "goals_against": 25,
+      "average": -12,
       "points": 13,
       "points_deduction": 0,
       "rank": 15
@@ -331,27 +331,27 @@
     {
       "team_id": "samsun",
       "name": "Samsunspor",
-      "played": 14,
-      "won": 3,
+      "played": 15,
+      "won": 4,
       "drawn": 1,
       "lost": 10,
-      "goals_for": 17,
-      "goals_against": 35,
-      "average": -18,
-      "points": 10,
+      "goals_for": 19,
+      "goals_against": 36,
+      "average": -17,
+      "points": 13,
       "points_deduction": 0,
       "rank": 16
     },
     {
       "team_id": "gaziantep",
       "name": "Gaziantep FK",
-      "played": 14,
+      "played": 15,
       "won": 2,
       "drawn": 2,
-      "lost": 10,
-      "goals_for": 10,
-      "goals_against": 24,
-      "average": -14,
+      "lost": 11,
+      "goals_for": 11,
+      "goals_against": 27,
+      "average": -16,
       "points": 8,
       "points_deduction": 0,
       "rank": 17
@@ -359,13 +359,13 @@
     {
       "team_id": "eyup",
       "name": "Eyüpspor",
-      "played": 14,
+      "played": 15,
       "won": 1,
       "drawn": 1,
-      "lost": 12,
+      "lost": 13,
       "goals_for": 4,
-      "goals_against": 36,
-      "average": -32,
+      "goals_against": 40,
+      "average": -36,
       "points": 4,
       "points_deduction": 0,
       "rank": 18
@@ -376,76 +376,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 211,
-          "coverage": 14
+          "sum": 238,
+          "coverage": 16
         },
         "galatasaray": {
-          "sum": 271,
-          "coverage": 14
+          "sum": 301,
+          "coverage": 15
         },
         "besiktas": {
-          "sum": 220,
-          "coverage": 13
+          "sum": 240,
+          "coverage": 14
         },
         "kocaeli": {
-          "sum": 182,
-          "coverage": 14
+          "sum": 195,
+          "coverage": 15
         },
         "alanya": {
-          "sum": 143,
-          "coverage": 13
+          "sum": 160,
+          "coverage": 14
         },
         "fenerbahce": {
-          "sum": 234,
-          "coverage": 13
+          "sum": 269,
+          "coverage": 15
         },
         "trabzon": {
-          "sum": 216,
-          "coverage": 14
+          "sum": 228,
+          "coverage": 15
         },
         "kasimpasa": {
-          "sum": 166,
-          "coverage": 13
+          "sum": 192,
+          "coverage": 16
         },
         "rize": {
-          "sum": 195,
-          "coverage": 13
+          "sum": 212,
+          "coverage": 14
         },
         "gaziantep": {
-          "sum": 182,
-          "coverage": 12
-        },
-        "corum": {
-          "sum": 184,
-          "coverage": 14
-        },
-        "basaksehir": {
-          "sum": 195,
-          "coverage": 14
-        },
-        "gencler": {
-          "sum": 162,
-          "coverage": 14
-        },
-        "erzurum": {
-          "sum": 128,
+          "sum": 191,
           "coverage": 13
         },
-        "konya": {
+        "corum": {
+          "sum": 200,
+          "coverage": 15
+        },
+        "basaksehir": {
+          "sum": 201,
+          "coverage": 15
+        },
+        "gencler": {
+          "sum": 168,
+          "coverage": 15
+        },
+        "erzurum": {
           "sum": 150,
           "coverage": 14
         },
+        "konya": {
+          "sum": 157,
+          "coverage": 15
+        },
         "samsun": {
-          "sum": 177,
-          "coverage": 14
+          "sum": 186,
+          "coverage": 15
         },
         "goztepe": {
-          "sum": 184,
-          "coverage": 12
+          "sum": 225,
+          "coverage": 15
         },
         "eyup": {
-          "sum": 143,
-          "coverage": 14
+          "sum": 145,
+          "coverage": 15
         }
       }
     },
@@ -453,76 +453,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 71,
-          "coverage": 14
+          "sum": 86,
+          "coverage": 16
         },
         "galatasaray": {
-          "sum": 95,
-          "coverage": 14
+          "sum": 106,
+          "coverage": 15
         },
         "besiktas": {
-          "sum": 91,
-          "coverage": 13
+          "sum": 99,
+          "coverage": 14
         },
         "kocaeli": {
-          "sum": 65,
-          "coverage": 14
+          "sum": 71,
+          "coverage": 15
         },
         "alanya": {
-          "sum": 42,
-          "coverage": 13
+          "sum": 45,
+          "coverage": 14
         },
         "fenerbahce": {
-          "sum": 94,
-          "coverage": 13
+          "sum": 104,
+          "coverage": 15
         },
         "trabzon": {
-          "sum": 91,
-          "coverage": 14
+          "sum": 94,
+          "coverage": 15
         },
         "kasimpasa": {
-          "sum": 57,
-          "coverage": 13
+          "sum": 68,
+          "coverage": 16
         },
         "rize": {
-          "sum": 69,
-          "coverage": 13
+          "sum": 74,
+          "coverage": 14
         },
         "gaziantep": {
-          "sum": 46,
-          "coverage": 12
+          "sum": 48,
+          "coverage": 13
         },
         "corum": {
-          "sum": 66,
-          "coverage": 14
+          "sum": 73,
+          "coverage": 15
         },
         "basaksehir": {
           "sum": 68,
-          "coverage": 14
+          "coverage": 15
         },
         "gencler": {
-          "sum": 48,
-          "coverage": 14
+          "sum": 49,
+          "coverage": 15
         },
         "erzurum": {
-          "sum": 44,
-          "coverage": 13
+          "sum": 49,
+          "coverage": 14
         },
         "konya": {
-          "sum": 46,
-          "coverage": 14
+          "sum": 47,
+          "coverage": 15
         },
         "samsun": {
-          "sum": 52,
-          "coverage": 14
+          "sum": 55,
+          "coverage": 15
         },
         "goztepe": {
-          "sum": 69,
-          "coverage": 12
+          "sum": 80,
+          "coverage": 15
         },
         "eyup": {
           "sum": 43,
-          "coverage": 14
+          "coverage": 15
         }
       }
     },
@@ -530,76 +530,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 76,
-          "coverage": 13
+          "sum": 84,
+          "coverage": 15
         },
         "galatasaray": {
-          "sum": 95,
-          "coverage": 14
+          "sum": 97,
+          "coverage": 15
         },
         "besiktas": {
-          "sum": 88,
-          "coverage": 14
+          "sum": 94,
+          "coverage": 15
         },
         "kocaeli": {
           "sum": 56,
           "coverage": 14
         },
         "alanya": {
-          "sum": 59,
-          "coverage": 14
+          "sum": 66,
+          "coverage": 15
         },
         "fenerbahce": {
-          "sum": 78,
-          "coverage": 13
+          "sum": 93,
+          "coverage": 15
         },
         "trabzon": {
-          "sum": 74,
-          "coverage": 14
+          "sum": 79,
+          "coverage": 15
         },
         "kasimpasa": {
-          "sum": 51,
-          "coverage": 13
+          "sum": 59,
+          "coverage": 16
         },
         "rize": {
-          "sum": 70,
-          "coverage": 14
+          "sum": 77,
+          "coverage": 15
         },
         "gaziantep": {
-          "sum": 62,
-          "coverage": 13
-        },
-        "corum": {
-          "sum": 55,
+          "sum": 63,
           "coverage": 14
         },
+        "corum": {
+          "sum": 62,
+          "coverage": 15
+        },
         "basaksehir": {
-          "sum": 64,
-          "coverage": 13
+          "sum": 71,
+          "coverage": 14
         },
         "gencler": {
           "sum": 56,
           "coverage": 13
         },
         "erzurum": {
-          "sum": 42,
-          "coverage": 13
-        },
-        "konya": {
-          "sum": 40,
-          "coverage": 13
-        },
-        "samsun": {
-          "sum": 59,
+          "sum": 47,
           "coverage": 14
         },
+        "konya": {
+          "sum": 41,
+          "coverage": 14
+        },
+        "samsun": {
+          "sum": 61,
+          "coverage": 15
+        },
         "goztepe": {
-          "sum": 60,
-          "coverage": 11
+          "sum": 72,
+          "coverage": 14
         },
         "eyup": {
-          "sum": 50,
-          "coverage": 13
+          "sum": 51,
+          "coverage": 14
         }
       }
     },
@@ -607,76 +607,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 37,
-          "coverage": 14
+          "sum": 40,
+          "coverage": 16
         },
         "galatasaray": {
-          "sum": 29,
-          "coverage": 14
+          "sum": 30,
+          "coverage": 15
         },
         "besiktas": {
           "sum": 48,
-          "coverage": 12
+          "coverage": 13
         },
         "kocaeli": {
-          "sum": 28,
-          "coverage": 13
+          "sum": 29,
+          "coverage": 14
         },
         "alanya": {
-          "sum": 23,
-          "coverage": 13
+          "sum": 26,
+          "coverage": 14
         },
         "fenerbahce": {
-          "sum": 27,
-          "coverage": 13
+          "sum": 31,
+          "coverage": 15
         },
         "trabzon": {
           "sum": 32,
-          "coverage": 14
+          "coverage": 15
         },
         "kasimpasa": {
-          "sum": 14,
-          "coverage": 11
-        },
-        "rize": {
-          "sum": 15,
-          "coverage": 13
-        },
-        "gaziantep": {
-          "sum": 28,
-          "coverage": 11
-        },
-        "corum": {
-          "sum": 21,
-          "coverage": 14
-        },
-        "basaksehir": {
           "sum": 19,
           "coverage": 14
         },
-        "gencler": {
-          "sum": 28,
+        "rize": {
+          "sum": 16,
           "coverage": 14
+        },
+        "gaziantep": {
+          "sum": 31,
+          "coverage": 12
+        },
+        "corum": {
+          "sum": 23,
+          "coverage": 15
+        },
+        "basaksehir": {
+          "sum": 21,
+          "coverage": 15
+        },
+        "gencler": {
+          "sum": 29,
+          "coverage": 15
         },
         "erzurum": {
           "sum": 16,
-          "coverage": 13
+          "coverage": 14
         },
         "konya": {
-          "sum": 27,
-          "coverage": 14
+          "sum": 28,
+          "coverage": 15
         },
         "samsun": {
-          "sum": 25,
-          "coverage": 13
+          "sum": 28,
+          "coverage": 14
         },
         "goztepe": {
-          "sum": 29,
-          "coverage": 12
+          "sum": 37,
+          "coverage": 15
         },
         "eyup": {
-          "sum": 14,
-          "coverage": 14
+          "sum": 17,
+          "coverage": 15
         }
       }
     },
@@ -684,76 +684,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 5883,
-          "coverage": 14
+          "sum": 6825,
+          "coverage": 16
         },
         "galatasaray": {
-          "sum": 6548,
-          "coverage": 14
+          "sum": 7419,
+          "coverage": 15
         },
         "besiktas": {
-          "sum": 6467,
-          "coverage": 13
+          "sum": 6991,
+          "coverage": 14
         },
         "kocaeli": {
-          "sum": 5536,
-          "coverage": 14
+          "sum": 5910,
+          "coverage": 15
         },
         "alanya": {
-          "sum": 4919,
-          "coverage": 13
+          "sum": 5454,
+          "coverage": 14
         },
         "fenerbahce": {
-          "sum": 6551,
-          "coverage": 13
+          "sum": 7595,
+          "coverage": 15
         },
         "trabzon": {
-          "sum": 6699,
-          "coverage": 14
+          "sum": 7065,
+          "coverage": 15
         },
         "kasimpasa": {
-          "sum": 4736,
-          "coverage": 13
+          "sum": 5935,
+          "coverage": 16
         },
         "rize": {
-          "sum": 5732,
-          "coverage": 13
+          "sum": 6106,
+          "coverage": 14
         },
         "gaziantep": {
-          "sum": 5612,
-          "coverage": 12
-        },
-        "corum": {
-          "sum": 6536,
-          "coverage": 14
-        },
-        "basaksehir": {
-          "sum": 6172,
-          "coverage": 14
-        },
-        "gencler": {
-          "sum": 4778,
-          "coverage": 14
-        },
-        "erzurum": {
-          "sum": 5363,
+          "sum": 5944,
           "coverage": 13
         },
-        "konya": {
-          "sum": 5536,
+        "corum": {
+          "sum": 7059,
+          "coverage": 15
+        },
+        "basaksehir": {
+          "sum": 6629,
+          "coverage": 15
+        },
+        "gencler": {
+          "sum": 5209,
+          "coverage": 15
+        },
+        "erzurum": {
+          "sum": 5873,
           "coverage": 14
+        },
+        "konya": {
+          "sum": 5863,
+          "coverage": 15
         },
         "samsun": {
-          "sum": 6310,
-          "coverage": 14
+          "sum": 6654,
+          "coverage": 15
         },
         "goztepe": {
-          "sum": 3578,
-          "coverage": 12
+          "sum": 4474,
+          "coverage": 15
         },
         "eyup": {
-          "sum": 5546,
-          "coverage": 14
+          "sum": 5840,
+          "coverage": 15
         }
       }
     },
@@ -761,76 +761,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 4862,
-          "coverage": 14
+          "sum": 5634,
+          "coverage": 16
         },
         "galatasaray": {
-          "sum": 5612,
-          "coverage": 14
+          "sum": 6429,
+          "coverage": 15
         },
         "besiktas": {
-          "sum": 5539,
-          "coverage": 13
+          "sum": 5990,
+          "coverage": 14
         },
         "kocaeli": {
-          "sum": 4414,
-          "coverage": 14
+          "sum": 4715,
+          "coverage": 15
         },
         "alanya": {
-          "sum": 3996,
-          "coverage": 13
+          "sum": 4456,
+          "coverage": 14
         },
         "fenerbahce": {
-          "sum": 5697,
-          "coverage": 13
+          "sum": 6600,
+          "coverage": 15
         },
         "trabzon": {
-          "sum": 5772,
-          "coverage": 14
+          "sum": 6076,
+          "coverage": 15
         },
         "kasimpasa": {
-          "sum": 3725,
-          "coverage": 13
+          "sum": 4671,
+          "coverage": 16
         },
         "rize": {
-          "sum": 4821,
-          "coverage": 13
+          "sum": 5128,
+          "coverage": 14
         },
         "gaziantep": {
-          "sum": 4708,
-          "coverage": 12
-        },
-        "corum": {
-          "sum": 5536,
-          "coverage": 14
-        },
-        "basaksehir": {
-          "sum": 5176,
-          "coverage": 14
-        },
-        "gencler": {
-          "sum": 3712,
-          "coverage": 14
-        },
-        "erzurum": {
-          "sum": 4411,
+          "sum": 4960,
           "coverage": 13
         },
-        "konya": {
-          "sum": 4553,
+        "corum": {
+          "sum": 5992,
+          "coverage": 15
+        },
+        "basaksehir": {
+          "sum": 5560,
+          "coverage": 15
+        },
+        "gencler": {
+          "sum": 4049,
+          "coverage": 15
+        },
+        "erzurum": {
+          "sum": 4850,
           "coverage": 14
+        },
+        "konya": {
+          "sum": 4795,
+          "coverage": 15
         },
         "samsun": {
-          "sum": 5246,
-          "coverage": 14
+          "sum": 5507,
+          "coverage": 15
         },
         "goztepe": {
-          "sum": 2540,
-          "coverage": 12
+          "sum": 3232,
+          "coverage": 15
         },
         "eyup": {
-          "sum": 4639,
-          "coverage": 14
+          "sum": 4876,
+          "coverage": 15
         }
       }
     },
@@ -915,76 +915,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 36,
-          "coverage": 14
+          "sum": 48,
+          "coverage": 16
         },
         "galatasaray": {
           "sum": 38,
-          "coverage": 14
+          "coverage": 15
         },
         "besiktas": {
-          "sum": 38,
-          "coverage": 13
+          "sum": 39,
+          "coverage": 14
         },
         "kocaeli": {
-          "sum": 42,
-          "coverage": 14
+          "sum": 43,
+          "coverage": 15
         },
         "alanya": {
-          "sum": 39,
-          "coverage": 13
-        },
-        "fenerbahce": {
-          "sum": 54,
-          "coverage": 13
-        },
-        "trabzon": {
-          "sum": 58,
+          "sum": 40,
           "coverage": 14
         },
+        "fenerbahce": {
+          "sum": 59,
+          "coverage": 15
+        },
+        "trabzon": {
+          "sum": 62,
+          "coverage": 15
+        },
         "kasimpasa": {
-          "sum": 43,
-          "coverage": 13
+          "sum": 53,
+          "coverage": 16
         },
         "rize": {
           "sum": 48,
-          "coverage": 13
+          "coverage": 14
         },
         "gaziantep": {
-          "sum": 28,
-          "coverage": 12
+          "sum": 33,
+          "coverage": 13
         },
         "corum": {
-          "sum": 39,
-          "coverage": 14
+          "sum": 42,
+          "coverage": 15
         },
         "basaksehir": {
-          "sum": 42,
-          "coverage": 14
+          "sum": 45,
+          "coverage": 15
         },
         "gencler": {
-          "sum": 61,
-          "coverage": 14
+          "sum": 65,
+          "coverage": 15
         },
         "erzurum": {
-          "sum": 44,
-          "coverage": 13
+          "sum": 47,
+          "coverage": 14
         },
         "konya": {
           "sum": 41,
           "coverage": 14
         },
         "samsun": {
-          "sum": 54,
-          "coverage": 14
+          "sum": 56,
+          "coverage": 15
         },
         "goztepe": {
-          "sum": 43,
-          "coverage": 12
+          "sum": 52,
+          "coverage": 14
         },
         "eyup": {
-          "sum": 45,
-          "coverage": 14
+          "sum": 52,
+          "coverage": 15
         }
       }
     },
@@ -992,76 +992,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 202,
-          "coverage": 14
+          "sum": 226,
+          "coverage": 16
         },
         "galatasaray": {
+          "sum": 181,
+          "coverage": 15
+        },
+        "besiktas": {
+          "sum": 203,
+          "coverage": 14
+        },
+        "kocaeli": {
+          "sum": 201,
+          "coverage": 15
+        },
+        "alanya": {
+          "sum": 187,
+          "coverage": 14
+        },
+        "fenerbahce": {
+          "sum": 189,
+          "coverage": 15
+        },
+        "trabzon": {
+          "sum": 151,
+          "coverage": 15
+        },
+        "kasimpasa": {
+          "sum": 245,
+          "coverage": 16
+        },
+        "rize": {
+          "sum": 150,
+          "coverage": 14
+        },
+        "gaziantep": {
+          "sum": 147,
+          "coverage": 13
+        },
+        "corum": {
+          "sum": 200,
+          "coverage": 15
+        },
+        "basaksehir": {
+          "sum": 195,
+          "coverage": 15
+        },
+        "gencler": {
+          "sum": 216,
+          "coverage": 15
+        },
+        "erzurum": {
           "sum": 169,
           "coverage": 14
         },
-        "besiktas": {
-          "sum": 189,
-          "coverage": 13
-        },
-        "kocaeli": {
-          "sum": 184,
-          "coverage": 14
-        },
-        "alanya": {
-          "sum": 178,
-          "coverage": 13
-        },
-        "fenerbahce": {
-          "sum": 162,
-          "coverage": 13
-        },
-        "trabzon": {
-          "sum": 140,
-          "coverage": 14
-        },
-        "kasimpasa": {
-          "sum": 213,
-          "coverage": 13
-        },
-        "rize": {
-          "sum": 143,
-          "coverage": 13
-        },
-        "gaziantep": {
-          "sum": 138,
-          "coverage": 12
-        },
-        "corum": {
-          "sum": 184,
-          "coverage": 14
-        },
-        "basaksehir": {
-          "sum": 180,
-          "coverage": 14
-        },
-        "gencler": {
-          "sum": 198,
-          "coverage": 14
-        },
-        "erzurum": {
-          "sum": 159,
-          "coverage": 13
-        },
         "konya": {
-          "sum": 168,
-          "coverage": 14
+          "sum": 175,
+          "coverage": 15
         },
         "samsun": {
-          "sum": 186,
-          "coverage": 14
+          "sum": 204,
+          "coverage": 15
         },
         "goztepe": {
-          "sum": 192,
-          "coverage": 12
+          "sum": 242,
+          "coverage": 15
         },
         "eyup": {
-          "sum": 139,
-          "coverage": 14
+          "sum": 144,
+          "coverage": 15
         }
       }
     },
@@ -1069,76 +1069,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 43,
-          "coverage": 14
+          "sum": 45,
+          "coverage": 16
         },
         "galatasaray": {
-          "sum": 22,
-          "coverage": 14
+          "sum": 24,
+          "coverage": 15
         },
         "besiktas": {
-          "sum": 28,
-          "coverage": 12
-        },
-        "kocaeli": {
-          "sum": 32,
-          "coverage": 14
-        },
-        "alanya": {
-          "sum": 30,
-          "coverage": 12
-        },
-        "fenerbahce": {
-          "sum": 22,
-          "coverage": 12
-        },
-        "trabzon": {
-          "sum": 20,
-          "coverage": 14
-        },
-        "kasimpasa": {
-          "sum": 34,
-          "coverage": 13
-        },
-        "rize": {
-          "sum": 25,
-          "coverage": 12
-        },
-        "gaziantep": {
-          "sum": 21,
-          "coverage": 12
-        },
-        "corum": {
-          "sum": 28,
-          "coverage": 14
-        },
-        "basaksehir": {
-          "sum": 27,
-          "coverage": 13
-        },
-        "gencler": {
-          "sum": 30,
-          "coverage": 14
-        },
-        "erzurum": {
-          "sum": 21,
-          "coverage": 13
-        },
-        "konya": {
           "sum": 29,
           "coverage": 13
         },
-        "samsun": {
-          "sum": 24,
+        "kocaeli": {
+          "sum": 33,
+          "coverage": 15
+        },
+        "alanya": {
+          "sum": 32,
+          "coverage": 13
+        },
+        "fenerbahce": {
+          "sum": 25,
           "coverage": 14
+        },
+        "trabzon": {
+          "sum": 22,
+          "coverage": 15
+        },
+        "kasimpasa": {
+          "sum": 42,
+          "coverage": 16
+        },
+        "rize": {
+          "sum": 26,
+          "coverage": 13
+        },
+        "gaziantep": {
+          "sum": 23,
+          "coverage": 13
+        },
+        "corum": {
+          "sum": 30,
+          "coverage": 15
+        },
+        "basaksehir": {
+          "sum": 28,
+          "coverage": 14
+        },
+        "gencler": {
+          "sum": 33,
+          "coverage": 15
+        },
+        "erzurum": {
+          "sum": 21,
+          "coverage": 14
+        },
+        "konya": {
+          "sum": 31,
+          "coverage": 14
+        },
+        "samsun": {
+          "sum": 28,
+          "coverage": 15
         },
         "goztepe": {
-          "sum": 28,
-          "coverage": 12
+          "sum": 32,
+          "coverage": 15
         },
         "eyup": {
-          "sum": 20,
-          "coverage": 14
+          "sum": 21,
+          "coverage": 15
         }
       }
     },
@@ -1147,7 +1147,7 @@
       "values": {
         "amed": {
           "sum": 3,
-          "coverage": 3
+          "coverage": 4
         },
         "galatasaray": {
           "sum": 2,
@@ -1175,7 +1175,7 @@
         },
         "kasimpasa": {
           "sum": 0,
-          "coverage": 1
+          "coverage": 2
         },
         "rize": {
           "sum": 1,
@@ -1186,8 +1186,8 @@
           "coverage": 1
         },
         "corum": {
-          "sum": 1,
-          "coverage": 1
+          "sum": 2,
+          "coverage": 2
         },
         "basaksehir": {
           "sum": 1,
@@ -1198,12 +1198,12 @@
           "coverage": 2
         },
         "erzurum": {
-          "sum": 0,
-          "coverage": 0
-        },
-        "konya": {
           "sum": 1,
           "coverage": 1
+        },
+        "konya": {
+          "sum": 2,
+          "coverage": 2
         },
         "samsun": {
           "sum": 2,
@@ -1211,7 +1211,7 @@
         },
         "goztepe": {
           "sum": 0,
-          "coverage": 1
+          "coverage": 2
         },
         "eyup": {
           "sum": 3,
@@ -1223,76 +1223,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 3,
-          "coverage": 14
+          "sum": 5,
+          "coverage": 16
         },
         "galatasaray": {
-          "sum": 4,
-          "coverage": 14
+          "sum": 5,
+          "coverage": 15
         },
         "besiktas": {
           "sum": 4,
-          "coverage": 14
+          "coverage": 15
         },
         "kocaeli": {
           "sum": 6,
-          "coverage": 14
+          "coverage": 15
         },
         "alanya": {
           "sum": 3,
-          "coverage": 14
+          "coverage": 15
         },
         "fenerbahce": {
-          "sum": 7,
-          "coverage": 14
+          "sum": 8,
+          "coverage": 16
         },
         "trabzon": {
           "sum": 9,
-          "coverage": 14
+          "coverage": 15
         },
         "kasimpasa": {
-          "sum": 4,
-          "coverage": 13
+          "sum": 6,
+          "coverage": 16
         },
         "rize": {
-          "sum": 4,
-          "coverage": 14
+          "sum": 5,
+          "coverage": 15
         },
         "gaziantep": {
           "sum": 2,
-          "coverage": 14
+          "coverage": 15
         },
         "corum": {
           "sum": 2,
-          "coverage": 14
+          "coverage": 15
         },
         "basaksehir": {
           "sum": 3,
-          "coverage": 14
+          "coverage": 15
         },
         "gencler": {
           "sum": 4,
-          "coverage": 14
+          "coverage": 15
         },
         "erzurum": {
           "sum": 4,
-          "coverage": 14
+          "coverage": 15
         },
         "konya": {
           "sum": 5,
-          "coverage": 14
+          "coverage": 15
         },
         "samsun": {
           "sum": 2,
-          "coverage": 14
+          "coverage": 15
         },
         "goztepe": {
           "sum": 3,
-          "coverage": 13
+          "coverage": 16
         },
         "eyup": {
           "sum": 1,
-          "coverage": 14
+          "coverage": 15
         }
       }
     },
@@ -1300,76 +1300,76 @@
       "kind": "count",
       "values": {
         "amed": {
-          "sum": 157,
-          "coverage": 14
+          "sum": 187,
+          "coverage": 16
         },
         "galatasaray": {
-          "sum": 159,
-          "coverage": 14
+          "sum": 161,
+          "coverage": 15
         },
         "besiktas": {
-          "sum": 123,
-          "coverage": 13
+          "sum": 132,
+          "coverage": 14
         },
         "kocaeli": {
-          "sum": 194,
-          "coverage": 14
+          "sum": 200,
+          "coverage": 15
         },
         "alanya": {
-          "sum": 192,
-          "coverage": 13
+          "sum": 201,
+          "coverage": 14
         },
         "fenerbahce": {
-          "sum": 182,
-          "coverage": 13
+          "sum": 203,
+          "coverage": 15
         },
         "trabzon": {
-          "sum": 194,
-          "coverage": 14
+          "sum": 208,
+          "coverage": 15
         },
         "kasimpasa": {
-          "sum": 177,
-          "coverage": 13
+          "sum": 232,
+          "coverage": 16
         },
         "rize": {
-          "sum": 184,
-          "coverage": 13
+          "sum": 190,
+          "coverage": 14
         },
         "gaziantep": {
-          "sum": 145,
-          "coverage": 12
-        },
-        "corum": {
-          "sum": 217,
-          "coverage": 14
-        },
-        "basaksehir": {
-          "sum": 191,
-          "coverage": 14
-        },
-        "gencler": {
-          "sum": 229,
-          "coverage": 14
-        },
-        "erzurum": {
-          "sum": 191,
+          "sum": 165,
           "coverage": 13
         },
-        "konya": {
-          "sum": 180,
+        "corum": {
+          "sum": 230,
+          "coverage": 15
+        },
+        "basaksehir": {
+          "sum": 208,
+          "coverage": 15
+        },
+        "gencler": {
+          "sum": 242,
+          "coverage": 15
+        },
+        "erzurum": {
+          "sum": 199,
           "coverage": 14
+        },
+        "konya": {
+          "sum": 195,
+          "coverage": 15
         },
         "samsun": {
-          "sum": 232,
-          "coverage": 14
+          "sum": 249,
+          "coverage": 15
         },
         "goztepe": {
-          "sum": 189,
-          "coverage": 12
+          "sum": 219,
+          "coverage": 15
         },
         "eyup": {
-          "sum": 207,
-          "coverage": 14
+          "sum": 237,
+          "coverage": 15
         }
       }
     }
@@ -1377,35 +1377,35 @@
   "insights": [
     {
       "id": "pas-var-puan-yok",
-      "team_id": "gaziantep",
-      "passes": 5612,
-      "points": 4,
-      "coverage": 12,
-      "played": 14
+      "team_id": "corum",
+      "passes": 7059,
+      "points": 16,
+      "coverage": 15,
+      "played": 15
     },
     {
       "id": "sut-cok-gol-nerede",
       "team_id": "gaziantep",
-      "shots": 182,
-      "goals": 6,
-      "coverage": 12,
-      "played": 14
+      "shots": 191,
+      "goals": 7,
+      "coverage": 13,
+      "played": 15
     },
     {
       "id": "evde-aslan",
-      "team_id": "besiktas",
-      "home_points": 22,
-      "home_games": 8,
-      "away_points": 7,
-      "away_games": 6
+      "team_id": "trabzon",
+      "home_points": 21,
+      "home_games": 7,
+      "away_points": 13,
+      "away_games": 8
     },
     {
       "id": "devre-arasi-rahatti",
       "team_id": "samsun",
       "lost_leads": 2,
       "dropped_points": 5,
-      "coverage": 14,
-      "played": 14
+      "coverage": 15,
+      "played": 15
     }
   ]
 }

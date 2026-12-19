@@ -3,7 +3,7 @@
   "league": "Türkiye Süper Lig",
   "provider": "goal_api",
   "note": "GOAL API'den çekilen maç kayıtları. Aynı sağlayıcı kimliği ikinci kez eklenmez.",
-  "match_count": 125,
+  "match_count": 137,
   "matches": [
     {
       "match_id": "goal-cmt71reqlsvtqt10776p0umxq",
@@ -4471,6 +4471,440 @@
         }
       },
       "half_time_home_goals": 2,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu75jbkk471kkm085fnxdb4i",
+      "provider": "goal_api",
+      "round": 16,
+      "date": "2026-12-18",
+      "home_team_id": "amed",
+      "away_team_id": "goztepe",
+      "home_goals": 3,
+      "away_goals": 0,
+      "stats": {
+        "amed": {
+          "corners": 5,
+          "shots": 14,
+          "shots_on_target": 9,
+          "fouls": 9,
+          "offsides": 0,
+          "yellow_cards": 0,
+          "saves": 5,
+          "passes": 525,
+          "accurate_passes": 410
+        },
+        "goztepe": {
+          "corners": 4,
+          "shots": 14,
+          "shots_on_target": 5,
+          "fouls": 15,
+          "offsides": 2,
+          "yellow_cards": 2,
+          "saves": 6,
+          "passes": 299,
+          "accurate_passes": 234
+        }
+      },
+      "half_time_home_goals": 3,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu75jbko471mkm08scl2tdmt",
+      "provider": "goal_api",
+      "round": 16,
+      "date": "2026-12-18",
+      "home_team_id": "kasimpasa",
+      "away_team_id": "fenerbahce",
+      "home_goals": 0,
+      "away_goals": 0,
+      "stats": {
+        "kasimpasa": {
+          "corners": 5,
+          "shots": 9,
+          "shots_on_target": 3,
+          "fouls": 11,
+          "offsides": 2,
+          "yellow_cards": 3,
+          "saves": 3,
+          "passes": 327,
+          "accurate_passes": 257
+        },
+        "fenerbahce": {
+          "corners": 12,
+          "shots": 21,
+          "shots_on_target": 3,
+          "fouls": 15,
+          "offsides": 2,
+          "yellow_cards": 1,
+          "saves": 3,
+          "passes": 591,
+          "accurate_passes": 527
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74kfmfpd5squ07fkebp7e9",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-14",
+      "home_team_id": "gaziantep",
+      "away_team_id": "besiktas",
+      "home_goals": 1,
+      "away_goals": 3,
+      "stats": {
+        "gaziantep": {
+          "corners": 1,
+          "shots": 9,
+          "shots_on_target": 2,
+          "fouls": 9,
+          "offsides": 3,
+          "yellow_cards": 2,
+          "saves": 5,
+          "passes": 332,
+          "accurate_passes": 252
+        },
+        "besiktas": {
+          "corners": 6,
+          "shots": 20,
+          "shots_on_target": 8,
+          "fouls": 14,
+          "offsides": 0,
+          "yellow_cards": 1,
+          "saves": 1,
+          "passes": 524,
+          "accurate_passes": 451
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74kcy0pcc5qu0706u3t19f",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-13",
+      "home_team_id": "fenerbahce",
+      "away_team_id": "trabzon",
+      "home_goals": 3,
+      "away_goals": 1,
+      "stats": {
+        "fenerbahce": {
+          "corners": 3,
+          "shots": 14,
+          "shots_on_target": 7,
+          "fouls": 12,
+          "offsides": 2,
+          "yellow_cards": 2,
+          "saves": 2,
+          "passes": 453,
+          "accurate_passes": 376
+        },
+        "trabzon": {
+          "corners": 5,
+          "shots": 12,
+          "shots_on_target": 3,
+          "fouls": 11,
+          "offsides": 0,
+          "yellow_cards": 2,
+          "saves": 4,
+          "passes": 366,
+          "accurate_passes": 304
+        }
+      },
+      "half_time_home_goals": 1,
+      "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74k9ubpbm1qu076zc6c5nd",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-13",
+      "home_team_id": "goztepe",
+      "away_team_id": "konya",
+      "home_goals": 3,
+      "away_goals": 1,
+      "stats": {
+        "goztepe": {
+          "corners": 3,
+          "shots": 15,
+          "shots_on_target": 3,
+          "fouls": 16,
+          "offsides": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "passes": 270,
+          "accurate_passes": 207
+        },
+        "konya": {
+          "corners": 1,
+          "shots": 7,
+          "shots_on_target": 1,
+          "fouls": 7,
+          "offsides": 1,
+          "yellow_cards": 2,
+          "red_cards": 1,
+          "passes": 327,
+          "accurate_passes": 242
+        }
+      },
+      "half_time_home_goals": 1,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74k9udpbm3qu071juctges",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-13",
+      "home_team_id": "rize",
+      "away_team_id": "basaksehir",
+      "home_goals": 2,
+      "away_goals": 0,
+      "stats": {
+        "rize": {
+          "corners": 7,
+          "shots": 17,
+          "shots_on_target": 5,
+          "fouls": 7,
+          "offsides": 1,
+          "yellow_cards": 1,
+          "saves": 0,
+          "passes": 374,
+          "accurate_passes": 307
+        },
+        "basaksehir": {
+          "corners": 7,
+          "shots": 6,
+          "shots_on_target": 0,
+          "fouls": 15,
+          "offsides": 2,
+          "yellow_cards": 1,
+          "saves": 3,
+          "passes": 457,
+          "accurate_passes": 384
+        }
+      },
+      "half_time_home_goals": 1,
+      "half_time_away_goals": 0
+    },
+    {
+      "match_id": "goal-cmu74k8fxpb98qu07u7maavhd",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-13",
+      "home_team_id": "kocaeli",
+      "away_team_id": "gencler",
+      "home_goals": 2,
+      "away_goals": 1,
+      "stats": {
+        "kocaeli": {
+          "shots": 13,
+          "shots_on_target": 6,
+          "fouls": 17,
+          "offsides": 1,
+          "yellow_cards": 1,
+          "saves": 1,
+          "passes": 374,
+          "accurate_passes": 301
+        },
+        "gencler": {
+          "shots": 6,
+          "shots_on_target": 1,
+          "fouls": 18,
+          "offsides": 1,
+          "yellow_cards": 3,
+          "saves": 4,
+          "passes": 431,
+          "accurate_passes": 337
+        }
+      },
+      "half_time_home_goals": 2,
+      "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74k5vzpa5oqu07f0ci5fb7",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-12",
+      "home_team_id": "eyup",
+      "away_team_id": "galatasaray",
+      "home_goals": 0,
+      "away_goals": 4,
+      "stats": {
+        "eyup": {
+          "corners": 1,
+          "shots": 2,
+          "shots_on_target": 0,
+          "fouls": 5,
+          "offsides": 3,
+          "yellow_cards": 1,
+          "saves": 7,
+          "passes": 294,
+          "accurate_passes": 237
+        },
+        "galatasaray": {
+          "corners": 2,
+          "shots": 30,
+          "shots_on_target": 11,
+          "fouls": 12,
+          "offsides": 1,
+          "yellow_cards": 2,
+          "saves": 0,
+          "passes": 871,
+          "accurate_passes": 817
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 3
+    },
+    {
+      "match_id": "goal-cmu74k1ytp8t3qu07n7pd357x",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-12",
+      "home_team_id": "alanya",
+      "away_team_id": "samsun",
+      "home_goals": 1,
+      "away_goals": 2,
+      "stats": {
+        "alanya": {
+          "corners": 7,
+          "shots": 17,
+          "shots_on_target": 3,
+          "fouls": 9,
+          "offsides": 3,
+          "yellow_cards": 2,
+          "saves": 1,
+          "passes": 535,
+          "accurate_passes": 460
+        },
+        "samsun": {
+          "corners": 2,
+          "shots": 9,
+          "shots_on_target": 3,
+          "fouls": 18,
+          "offsides": 3,
+          "yellow_cards": 4,
+          "saves": 2,
+          "passes": 344,
+          "accurate_passes": 261
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 2
+    },
+    {
+      "match_id": "goal-cmu74k150p8jqqu079wpxo6sq",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-12",
+      "home_team_id": "erzurum",
+      "away_team_id": "kasimpasa",
+      "home_goals": 0,
+      "away_goals": 1,
+      "stats": {
+        "erzurum": {
+          "corners": 5,
+          "shots": 22,
+          "shots_on_target": 5,
+          "fouls": 10,
+          "offsides": 0,
+          "yellow_cards": 0,
+          "red_cards": 1,
+          "saves": 3,
+          "passes": 510,
+          "accurate_passes": 439
+        },
+        "kasimpasa": {
+          "corners": 1,
+          "shots": 8,
+          "shots_on_target": 4,
+          "fouls": 12,
+          "offsides": 3,
+          "yellow_cards": 2,
+          "red_cards": 0,
+          "saves": 5,
+          "passes": 378,
+          "accurate_passes": 301
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 1
+    },
+    {
+      "match_id": "goal-cmu74k03mp87lqu07hqzpthma",
+      "provider": "goal_api",
+      "round": 15,
+      "date": "2026-12-11",
+      "home_team_id": "corum",
+      "away_team_id": "amed",
+      "home_goals": 0,
+      "away_goals": 4,
+      "stats": {
+        "corum": {
+          "corners": 7,
+          "shots": 16,
+          "shots_on_target": 7,
+          "fouls": 16,
+          "offsides": 2,
+          "yellow_cards": 2,
+          "red_cards": 1,
+          "saves": 3,
+          "passes": 523,
+          "accurate_passes": 456
+        },
+        "amed": {
+          "corners": 3,
+          "shots": 13,
+          "shots_on_target": 6,
+          "fouls": 15,
+          "offsides": 3,
+          "yellow_cards": 2,
+          "red_cards": 0,
+          "saves": 7,
+          "passes": 417,
+          "accurate_passes": 362
+        }
+      },
+      "half_time_home_goals": 0,
+      "half_time_away_goals": 2
+    },
+    {
+      "match_id": "goal-cmu74jwynp75yqu07ponp1lhu",
+      "provider": "goal_api",
+      "round": 14,
+      "date": "2026-12-07",
+      "home_team_id": "kasimpasa",
+      "away_team_id": "goztepe",
+      "home_goals": 1,
+      "away_goals": 1,
+      "stats": {
+        "kasimpasa": {
+          "corners": 2,
+          "shots": 9,
+          "shots_on_target": 4,
+          "fouls": 9,
+          "offsides": 0,
+          "yellow_cards": 3,
+          "saves": 2,
+          "passes": 494,
+          "accurate_passes": 388
+        },
+        "goztepe": {
+          "corners": 5,
+          "shots": 12,
+          "shots_on_target": 3,
+          "fouls": 19,
+          "offsides": 6,
+          "yellow_cards": 1,
+          "saves": 3,
+          "passes": 327,
+          "accurate_passes": 251
+        }
+      },
+      "half_time_home_goals": 0,
       "half_time_away_goals": 0
     }
   ]
