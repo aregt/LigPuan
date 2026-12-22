@@ -50,7 +50,7 @@ GOAL_FILE = ROOT / "data" / "matches" / "goal-superlig-2026-27.json"
 PROVIDER = "goal_api"
 TIMEOUT = 20
 TRIES = 3
-RECHECK_DAYS = 3
+RECHECK_DAYS = 14
 
 # LP-04'te ölçülen ve takıma yazılabilen alanlar (ölçü adı -> yerel anahtar).
 ROW_FIELDS = (
@@ -67,8 +67,8 @@ ROW_FIELDS = (
     ("Kırmızı kart", "red_cards"),
 )
 
-# Yayın doğrulamasının %80 eşiğini dayattığı temel alanlar. Bunlar eksikken
-# kaydın yaşı ne olursa olsun yeniden çekilir; doluysa yaş sınırı uygulanır.
+# Yeni maçların ve yeniden kontrol penceresindeki maçların %80 kalite
+# eşiğinde kullanılan alanlar. Eski maçlardaki eksik alanlar ayrıca tamamlanır.
 CORE_FIELDS = ("shots", "passes", "corners")
 
 STAT_LABELS = {
@@ -482,6 +482,11 @@ def run(client, today=None):
     red_notes = []
     seen_labels = set()
     field_hits = {local: 0 for _label, local in ROW_FIELDS}
+    required_hits = {field: 0 for field in CORE_FIELDS}
+    required_count = 0
+    new_hits = {field: 0 for field in CORE_FIELDS}
+    new_count = 0
+    historical_backfills = 0
     for match_id, fixture in to_fetch:
         home_pid, away_pid = fixture_sides(fixture)
         if home_pid is None or away_pid is None:
@@ -502,9 +507,35 @@ def run(client, today=None):
         for local in field_hits:
             if local in home or local in away:
                 field_hits[local] += 1
+        previous = stored.get(match_id)
+        historical = previous is not None and previous.get("date", "") < cutoff
+        if historical:
+            historical_backfills += 1
+        else:
+            required_count += 1
+            for field in CORE_FIELDS:
+                if field in home and field in away:
+                    required_hits[field] += 1
+        if previous is None:
+            new_count += 1
+            for field in CORE_FIELDS:
+                if field in home and field in away:
+                    new_hits[field] += 1
+        if previous is not None:
+            if (previous["home_team_id"], previous["away_team_id"]) != (home_id, away_id):
+                raise FetchError(f"maç {match_id}: saklanan takım kimlikleri değişti; yayın korunuyor")
+            previous_stats = previous.get("stats") or {}
+            # Dolu yeni değerler sağlayıcı düzeltmelerini yansıtır.
+            # Yeni yanıtta eksik kalan alanlar önceki değeri silemez.
+            home = {**previous_stats.get(home_id, {}), **home}
+            away = {**previous_stats.get(away_id, {}), **away}
+            problems = check_contradictions(match_id, home, away)
+            if problems:
+                raise FetchError("; ".join(problems))
         home_goals, away_goals = scores
         fetched.append(
             {
+                **(previous or {}),
                 "match_id": match_id,
                 "provider": PROVIDER,
                 "round": round_no,
@@ -531,12 +562,18 @@ def run(client, today=None):
         record["half_time_home_goals"], record["half_time_away_goals"] = half_time
     goal_records = list(merged.values())
 
-    if fetched and max(field_hits["shots"], field_hits["passes"], field_hits["corners"]) * 10 < len(fetched) * 8:
+    if required_count and max(required_hits.values()) * 10 < required_count * 8:
         labels = ", ".join(sorted(seen_labels)[:12]) or "istatistik satırı yok"
         raise FetchError(
             "çekilen maçların en az %80'inde temel istatistik yok; önceki yayın korundu "
-            f"(çekilen {len(fetched)} maç: şut {field_hits['shots']}, pas {field_hits['passes']}, "
-            f"korner {field_hits['corners']}; görülen etiketler: {labels})"
+            f"(çekilen {required_count} maç: şut {required_hits['shots']}, pas {required_hits['passes']}, "
+            f"korner {required_hits['corners']}; eski eksik kayıt kontrolü {historical_backfills}; "
+            f"görülen etiketler: {labels})"
+        )
+    if new_count and max(new_hits.values()) * 10 < new_count * 8:
+        raise FetchError(
+            "yeni maçların en az %80'inde temel istatistik yok; önceki yayın korundu "
+            f"(yeni {new_count} maç: {new_hits})"
         )
 
     map_season, league_label, teams = update_data.load_teams()
@@ -546,6 +583,15 @@ def run(client, today=None):
     if not combined:
         raise FetchError("yayınlanacak maç kaydı yok; data/site.json değiştirilmedi")
     update_data.validate(teams, combined)
+    season_hits = {
+        field: sum(
+            all(field in (record.get("stats") or {}).get(team_id, {}) for team_id in
+                (record["home_team_id"], record["away_team_id"]))
+            for record in goal_records
+        )
+        for field in CORE_FIELDS
+    }
+
     state = update_data.aggregate(teams, combined)
     site = update_data.build_site(map_season, league_label, teams, combined, state)
 
@@ -560,6 +606,12 @@ def run(client, today=None):
         "skipped_old": skipped_old,
         "skipped_unfinished": skipped_unfinished,
         "field_hits": field_hits,
+        "required_count": required_count,
+        "new_count": new_count,
+        "new_hits": new_hits,
+        "season_hits": season_hits,
+        "required_hits": required_hits,
+        "historical_backfills": historical_backfills,
         "processed": len(fetched),
         "red_notes": red_notes,
         "notes": notes,
@@ -600,6 +652,12 @@ def print_summary(summary):
         f"{local} {summary['field_hits'][local]}/{summary['processed']}" for _label, local in ROW_FIELDS
     )
     print(f"alan kapsamı (işlenen maç): {coverage}")
+    if "required_count" in summary:
+        print(f"kalite kontrolü: {summary['required_count']} yeni/yakın maç; "
+              f"{summary['historical_backfills']} eski eksik kayıt ayrıca kontrol edildi; "
+              f"ham temel alanlar: {summary['required_hits']}")
+        print(f"yeni {summary['new_count']} maçın ham temel alanları: {summary['new_hits']}")
+        print(f"sezonun {summary['stored_total']} maçında çift takım kapsamı: {summary['season_hits']}")
     for line in summary["red_notes"][:10]:
         print(f"kırmızı kart: {line}")
     for line in summary["notes"][:10]:
