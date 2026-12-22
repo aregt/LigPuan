@@ -548,7 +548,8 @@ def run(client, today=None):
             }
         )
 
-    merged = dict(stored)
+    # İlk yarı düzeltmeleri de değişiklik karşılaştırmasında görünmelidir.
+    merged = {match_id: dict(record) for match_id, record in stored.items()}
     for record in fetched:
         merged[record["match_id"]] = record
     for fixture in fixtures:
@@ -574,6 +575,12 @@ def run(client, today=None):
         raise FetchError(
             "yeni maçların en az %80'inde temel istatistik yok; önceki yayın korundu "
             f"(yeni {new_count} maç: {new_hits})"
+        )
+
+    if historical_backfills and not required_count and merged == stored:
+        raise FetchError(
+            "yalnızca eski eksik maçlar kontrol edildi ancak yeni geçerli veri veya düzeltme gelmedi; "
+            "son doğru yayın ve güncelleme zamanı korundu"
         )
 
     map_season, league_label, teams = update_data.load_teams()
