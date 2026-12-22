@@ -709,6 +709,17 @@ def build_main():
     if insights:
         parts.append(insights)
 
+    parts.append(
+        '    <section class="analysis-feature" aria-labelledby="analysis-feature-title">\n'
+        '      <header class="insights-heading"><h2 id="analysis-feature-title">VERİ ANALİZİ</h2></header>\n'
+        '      <div class="insight-card">\n'
+        '        <h3><a href="/analiz/trabzonspor-kocaelispor-509-pas/">Trabzonspor’un 509 pası galibiyete yetmedi</a></h3>\n'
+        '        <p class="insight-detail">Kocaelispor karşısındaki maç istatistikleri ve Trabzonspor’un sekiz iç saha, sekiz deplasman maçındaki puan farkı.</p>\n'
+        '        <p class="insight-scope"><time datetime="2026-12-22">22 Aralık 2026</time> · Süper Lig, 16. hafta</p>\n'
+        '      </div>\n'
+        '    </section>'
+    )
+
     jump = "\n".join(
         f'          <a href="#{cat_id}-baslik">{cat_title}</a>' for cat_id, cat_title in CATEGORIES
     )
@@ -819,6 +830,7 @@ def render_head():
   <title>LigPuan — Türkiye Süper Lig puan durumu ve ligin enleri</title>
   <meta name="description" content="Türkiye Süper Lig puan durumu ve ligin enleri: gol, şut, korner, pas, topa sahip olma, savunma ve disiplin sıralamaları tek sayfada.">
   <link rel="canonical" href="https://ligpuan.com/">
+  <meta name="google-site-verification" content="nS95WWcSX1sMeGzQxYV7Zq53Myhqr1n1KKqFgQD6JOM" />
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
