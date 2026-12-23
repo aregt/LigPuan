@@ -673,7 +673,7 @@ def render_insights():
         illustration = illustrations.get(kind)
         visual = (
             f'<figure class="insight-visual"><img src="/assets/{illustration}" alt="" loading="lazy">'
-            '<figcaption>Temsili görsel</figcaption></figure>' if illustration else ""
+            '<figcaption>Yapay zekâ görseli</figcaption></figure>' if illustration else ""
         )
         cards.append(
             f'      <article class="insight-card" id="{kind}">\n' +
@@ -704,7 +704,7 @@ def render_insights():
 
 def render_analysis_feature():
     return """    <section class="analysis-feature" aria-labelledby="analysis-feature-title">
-      <img class="feature-image" src="/assets/haftanin-analizi.webp" alt="" fetchpriority="high">
+      <img class="feature-image" src="/assets/tribun-atmosferi.webp" alt="Bordo-mavi ve yeşil-siyah renkli atkılarla dolu bir futbol tribününde maç heyecanı yaşayan taraftarlar" fetchpriority="high">
       <div class="feature-content">
         <span class="feature-kicker">VERİ ANALİZİ · 16. HAFTA</span>
         <h2 id="analysis-feature-title">509 pas, <em>0 puan.</em></h2>
@@ -713,7 +713,7 @@ def render_analysis_feature():
         <p class="feature-date">Maç: 21 Aralık 2026 · Yayın: <time datetime="2026-12-22">22 Aralık 2026</time></p>
         <a class="feature-link" href="/analiz/trabzonspor-kocaelispor-509-pas/">Analizi oku →</a>
       </div>
-      <span class="feature-image-note">Temsili görsel</span>
+      <span class="feature-image-note">Yapay zekâ görseli</span>
     </section>"""
 
 
