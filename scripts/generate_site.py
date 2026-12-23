@@ -646,6 +646,7 @@ def render_insights():
         "pas-var-puan-yok": "pas-hikayesi.webp",
         "sut-cok-gol-nerede": "sut-hikayesi.webp",
         "evde-aslan": "ic-saha-hikayesi.webp",
+        "devre-arasi-rahatti": "devre-arasi-hikayesi.webp",
     }
     cards = []
     for entry in entries:
@@ -691,11 +692,12 @@ def render_insights():
         '      <p class="insights-pending">Devre Arası Rahattı, Son Düdük Değil: '
         'İlk yarı skorları henüz kayıtlı değil; veri geldiğinde bu karşılaştırma açılacak.</p>\n'
     )
+    grid_class = "insights-grid insights-grid--four" if len(cards) == 4 else "insights-grid"
     return (
         '    <section class="insights" id="sahanin-ters-kosesi" aria-labelledby="insights-title">\n'
         '      <header class="insights-heading"><h2 id="insights-title">SAHANIN TERS KÖŞESİ</h2>'
         '<p>Tabloda ilk bakışta görünmeyenler</p></header>\n'
-        '      <div class="insights-grid">\n' + "\n".join(cards) + '\n      </div>\n' + pending +
+        f'      <div class="{grid_class}">\n' + "\n".join(cards) + '\n      </div>\n' + pending +
         '    </section>'
     )
 

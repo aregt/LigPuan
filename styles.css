@@ -1738,7 +1738,7 @@ tbody tr:hover th {
 .ad.ad-brand--becda { background: #172622; color: #f6f5f1; }
 .ad.ad-brand--parcasor { background: #f0faf7; color: #111b21; }
 .ad.ad-brand--rafbu { background: #fff; color: #172622; }
-.ad.ad-brand--torqrig { background: #ecf0f2; color: #172622; }
+.ad.ad-brand--torqrig { background: #1a2225; color: #fff; }
 
 .ad[class*="ad-brand--"] {
   position: relative;
@@ -1775,8 +1775,18 @@ tbody tr:hover th {
 .ad-logo { width: 144px; max-width: 100%; height: auto; object-fit: contain; }
 .ad-product { display: block; width: 100%; max-width: 270px; height: auto; }
 .ad--rectangle .ad-creative, .ad--skyscraper .ad-creative { flex-direction: column; }
-.ad--skyscraper .ad-logo { width: 160px; }
-.ad--skyscraper .ad-creative { gap: 26px; }
+.ad--skyscraper { min-height: 440px; }
+.ad--skyscraper .ad-logo { width: 230px; }
+.ad--skyscraper .ad-creative { gap: 22px; }
+.ad--skyscraper .ad-copy { max-width: 15ch; font-size: 22px; }
+.ad--skyscraper .ad-visit {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: #a60c20;
+  color: white;
+}
 .ad--rectangle .ad-logo { width: 175px; max-height: 110px; }
 .ad--weekly .ad-logo { width: 100px; }
 .ad--weekly .ad-creative { font-size: 14px; }
@@ -1795,6 +1805,11 @@ tbody tr:hover th {
 
 @media (width >= 700px) {
   .insights-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .insights-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (width >= 1100px) {
+  .insights-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 @media (width < 700px) {
