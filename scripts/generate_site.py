@@ -642,6 +642,12 @@ def render_insights():
         "evde-aslan": "Evde Aslan, Deplasmanda Kedi",
         "devre-arasi-rahatti": "Devre Arası Rahattı, Son Düdük Değil",
     }
+    illustrations = {
+        "pas-var-puan-yok": "pas-hikayesi.webp",
+        "sut-cok-gol-nerede": "sut-hikayesi.webp",
+        "evde-aslan": "ic-saha-hikayesi.webp",
+        "devre-arasi-rahatti": "devre-arasi-hikayesi.webp",
+    }
     cards = []
     for entry in entries:
         kind = entry["id"]
@@ -664,8 +670,14 @@ def render_insights():
             scope = f'Kapsam: {entry["coverage"]}/{entry["played"]} maç · İlk yarı ve maç sonu skorları'
         else:
             continue
+        illustration = illustrations.get(kind)
+        visual = (
+            f'<figure class="insight-visual"><img src="/assets/{illustration}" alt="" loading="lazy">'
+            '<figcaption>Temsili görsel</figcaption></figure>' if illustration else ""
+        )
         cards.append(
-            f'      <article class="insight-card" id="{kind}">\n'
+            f'      <article class="insight-card" id="{kind}">\n' +
+            (f'        {visual}\n' if visual else "") +
             f'        <h3><a href="#{kind}">{titles[kind]}</a></h3>\n'
             f'        <p class="insight-team">{escape(team["name"])}</p>\n'
             f'        <p class="insight-number">{number}</p>\n'
@@ -680,45 +692,82 @@ def render_insights():
         '      <p class="insights-pending">Devre Arası Rahattı, Son Düdük Değil: '
         'İlk yarı skorları henüz kayıtlı değil; veri geldiğinde bu karşılaştırma açılacak.</p>\n'
     )
+    grid_class = "insights-grid insights-grid--four" if len(cards) == 4 else "insights-grid"
     return (
         '    <section class="insights" id="sahanin-ters-kosesi" aria-labelledby="insights-title">\n'
         '      <header class="insights-heading"><h2 id="insights-title">SAHANIN TERS KÖŞESİ</h2>'
         '<p>Tabloda ilk bakışta görünmeyenler</p></header>\n'
-        '      <div class="insights-grid">\n' + "\n".join(cards) + '\n      </div>\n' + pending +
+        f'      <div class="{grid_class}">\n' + "\n".join(cards) + '\n      </div>\n' + pending +
         '    </section>'
+    )
+
+
+def render_analysis_feature():
+    return """    <section class="analysis-feature" aria-labelledby="analysis-feature-title">
+      <img class="feature-image" src="/assets/haftanin-analizi.webp" alt="" fetchpriority="high">
+      <div class="feature-content">
+        <span class="feature-kicker">VERİ ANALİZİ · 16. HAFTA</span>
+        <h2 id="analysis-feature-title">509 pas, <em>0 puan.</em></h2>
+        <p>Trabzonspor’un 509 pası galibiyete yetmedi. Kaleyi bulan şutlarda iki takım eşitti.</p>
+        <p class="feature-score">Trabzonspor <strong>0 – 1</strong> Kocaelispor</p>
+        <p class="feature-date">Maç: 21 Aralık 2026 · Yayın: <time datetime="2026-12-22">22 Aralık 2026</time></p>
+        <a class="feature-link" href="/analiz/trabzonspor-kocaelispor-509-pas/">Analizi oku →</a>
+      </div>
+      <span class="feature-image-note">Temsili görsel</span>
+    </section>"""
+
+
+def render_ad(slot, brand):
+    creatives = {
+        "becda": (
+            '<img class="ad-logo" src="/assets/becda-logo.svg" alt="Becda">',
+            'Yazılımınız uzmanlarınızdan öğrensin. Emin değilse uydurmasın.',
+            'https://becda.com/',
+        ),
+        "parcasor": (
+            '<span class="parcasor-wordmark"><img src="/assets/parcasor-sora.svg" alt="">Parça<span>Sor</span><i>.</i></span>',
+            'Oto yedek parçayı esnafa sor',
+            'https://parcasor.com/',
+        ),
+        "torqrig": (
+            '<img class="ad-logo" src="/assets/torqrig-logo.svg" alt="TORQRIG Parts">'
+            '<img class="ad-product" src="/assets/torqrig-parcalar.png" alt="TORQRIG Parts kamyon parçaları" loading="lazy">',
+            'Ağır hizmet kamyon parçaları',
+            'https://torqrigparts.com/',
+        ),
+        "rafbu": (
+            '<img class="ad-logo" src="/assets/rafbu-logo.png" alt="RafBu" loading="lazy">',
+            'Konsinye ticaret platformu · Çok yakında',
+            None,
+        ),
+    }
+    mark, copy, url = creatives[brand]
+    if slot == "weekly":
+        copy = "Emin değilse uydurmasın. Becda ile uzman bilgisi yazılımınıza taşınsın."
+    creative = f'{mark}<span class="ad-copy">{copy}</span>'
+    if url:
+        creative = f'<a class="ad-creative" href="{url}" rel="sponsored">{creative}<span class="ad-visit">Siteyi ziyaret et →</span></a>'
+    else:
+        creative = f'<div class="ad-creative">{creative}</div>'
+    return (
+        f'    <aside class="ad ad--{slot} ad-brand--{brand}" aria-label="Reklam">\n'
+        f'      <span class="ad-label">Reklam</span>\n      {creative}\n    </aside>'
     )
 
 
 def build_main():
     parts = [
-        '    <aside class="ad ad--leaderboard" aria-label="Reklam">\n'
-        '      <span class="ad-label">Reklam alanı · 970×90</span>\n'
-        "    </aside>",
+        render_ad("leaderboard", "becda"),
         "    <div class=\"season-strip\">\n"
         f'      <span class="season-strip-title">{league_strip()}</span>\n'
         '      <span class="season-strip-motto">Daha fazla futbol | Daha fazla veri | Her zaman LigPuan</span>\n'
         "    </div>",
-        render_standings(),
+        '    <div class="homepage-top">\n' + render_analysis_feature() + "\n" + render_standings() + "\n    </div>",
+        render_ad("matchday", "parcasor"),
     ]
-    parts.append(
-        '    <aside class="ad ad--matchday" aria-label="Reklam">\n'
-        '      <span class="ad-label">Reklam alanı · Maç günü sponsoru</span>\n'
-        "    </aside>"
-    )
     insights = render_insights()
     if insights:
         parts.append(insights)
-
-    parts.append(
-        '    <section class="analysis-feature" aria-labelledby="analysis-feature-title">\n'
-        '      <header class="insights-heading"><h2 id="analysis-feature-title">VERİ ANALİZİ</h2></header>\n'
-        '      <div class="insight-card">\n'
-        '        <h3><a href="/analiz/trabzonspor-kocaelispor-509-pas/">Trabzonspor’un 509 pası galibiyete yetmedi</a></h3>\n'
-        '        <p class="insight-detail">Kocaelispor karşısındaki maç istatistikleri ve Trabzonspor’un sekiz iç saha, sekiz deplasman maçındaki puan farkı.</p>\n'
-        '        <p class="insight-scope"><time datetime="2026-12-22">22 Aralık 2026</time> · Süper Lig, 16. hafta</p>\n'
-        '      </div>\n'
-        '    </section>'
-    )
 
     jump = "\n".join(
         f'          <a href="#{cat_id}-baslik">{cat_title}</a>' for cat_id, cat_title in CATEGORIES
@@ -739,9 +788,7 @@ def build_main():
         + "\n"
         + render_group(*CATEGORIES[1])
         + "\n"
-        + '          <aside class="ad ad--weekly" aria-label="Reklam">\n'
-        + '            <span class="ad-label">Haftanın liderliği · Sponsor alanı</span>\n'
-        + "          </aside>\n"
+        + render_ad("weekly", "becda") + "\n"
         + render_group(*CATEGORIES[2])
         + "\n"
         + render_group(*CATEGORIES[3])
@@ -749,18 +796,11 @@ def build_main():
         + "        </div>\n"
         "\n"
         '        <aside class="commercial-rail">\n'
-        '          <div class="ad ad--rectangle" aria-label="Reklam">\n'
-        '            <span class="ad-label">Reklam alanı</span>\n'
-        '            <span class="ad-size">300×250</span>\n'
-        "          </div>\n"
-        "\n"
+        + render_ad("rectangle", "rafbu") + "\n"
         + render_this_week()
         + "\n"
         "\n"
-        '          <div class="ad ad--skyscraper" aria-label="Reklam">\n'
-        '            <span class="ad-label">Reklam alanı</span>\n'
-        '            <span class="ad-size">300×600</span>\n'
-        "          </div>\n"
+        + render_ad("skyscraper", "torqrig") + "\n"
         "        </aside>\n"
         "      </div>\n"
         "    </section>"
