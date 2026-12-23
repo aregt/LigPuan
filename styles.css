@@ -1822,3 +1822,32 @@ tbody tr:hover th {
   .feature-content p { font-size: 16px; }
   .homepage-top .standings-table .team { white-space: normal; overflow-wrap: anywhere; }
 }
+
+
+/* Native, keyboard-accessible match quiz. */
+.match-quiz {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  border: 1px solid var(--green-950);
+  background: var(--white);
+  margin: 18px 0;
+}
+.quiz-visual { position: relative; min-width: 0; margin: 0; background: var(--green-950); }
+.quiz-visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.quiz-visual figcaption { position: absolute; top: 8px; right: 8px; padding: 3px 6px; background: #04372edb; color: white; font-size: 11px; }
+.quiz-content { min-width: 0; padding: clamp(16px, 3vw, 28px); }
+.quiz-content h2 { color: var(--green-950); font-size: 26px; margin: 0 0 4px; border-left: 6px solid var(--yellow); padding-left: 10px; }
+.quiz-context { color: var(--ink-muted); margin: 8px 0; font-size: 15px; }
+.quiz-question { color: var(--green-950); font-size: clamp(22px, 3vw, 30px); font-weight: 800; line-height: 1.15; margin: 10px 0 16px; }
+.quiz-options { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; margin-bottom: 15px; }
+.quiz-options details { flex: 1 1 8rem; border: 1px solid var(--green-950); min-width: 0; }
+.quiz-options summary { padding: 11px 12px; min-height: 44px; font-size: 17px; color: var(--green-950); font-weight: 800; cursor: pointer; }
+.quiz-options summary:hover, .quiz-options details[open] summary { background: var(--yellow); }
+.quiz-options summary:focus-visible { outline: 3px solid var(--green-950); outline-offset: 2px; }
+.quiz-options details p { padding: 8px 12px 12px; margin: 0; color: var(--green-950); }
+.quiz-content > a { color: var(--green-950); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 650px) {
+  .match-quiz { grid-template-columns: 1fr; }
+  .quiz-visual img { aspect-ratio: 16 / 9; height: auto; }
+  .quiz-options { display: grid; grid-template-columns: 1fr; }
+}

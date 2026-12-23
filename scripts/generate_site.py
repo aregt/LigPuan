@@ -717,6 +717,23 @@ def render_analysis_feature():
     </section>"""
 
 
+def render_match_quiz():
+    return """    <section class="match-quiz" id="tribun-testi" aria-labelledby="quiz-title">
+      <figure class="quiz-visual"><img src="/assets/tribun-testi-kaleci.webp" alt="Futbol kalesine gelen şutu karşılamak için uzanan kaleci" loading="lazy" width="1200" height="800"><figcaption>Yapay zekâ görseli</figcaption></figure>
+      <div class="quiz-content">
+        <h2 id="quiz-title">TRİBÜN TESTİ</h2>
+        <p class="quiz-context">Trabzonspor – Kocaelispor · 16. hafta</p>
+        <p class="quiz-question">Trabzonspor’un 11 şutundan kaçı kaleyi buldu?</p>
+        <div class="quiz-options">
+          <details name="quiz-shot"><summary>2 şut</summary><p>Bu kez olmadı. Doğru cevap 4 şut.</p></details>
+          <details name="quiz-shot"><summary>4 şut</summary><p><strong>Doğru!</strong> Trabzonspor ve Kocaelispor kaleyi dörder kez buldu.</p></details>
+          <details name="quiz-shot"><summary>7 şut</summary><p>Bu kez olmadı. Doğru cevap 4 şut.</p></details>
+        </div>
+        <a href="/analiz/trabzonspor-kocaelispor-509-pas/">Maçın tüm istatistiklerini incele →</a>
+      </div>
+    </section>"""
+
+
 def render_ad(slot, brand):
     creatives = {
         "becda": (
@@ -764,6 +781,7 @@ def build_main():
         "    </div>",
         '    <div class="homepage-top">\n' + render_analysis_feature() + "\n" + render_standings() + "\n    </div>",
         render_ad("matchday", "parcasor"),
+        render_match_quiz(),
     ]
     insights = render_insights()
     if insights:
